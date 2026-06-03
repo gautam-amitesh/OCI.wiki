@@ -1,10 +1,14 @@
 # On Premises(data center)
-1. Servers are computers with high-end configuration(CPU, memory, and storage) which run non-stop and efficiently.
+1. Servers are computers with high-end configuration(CPU, memory, and storage) which run non-stop and still work efficiently.
 2. Data center is a place where we have multiple server room to store servers.
 
 ## Maintenance
 ### Capital expenses
-Cost of products and services needed for maintaining data center:-
+Cost of products and services needed to keep the servers running uninterupted:-
+1. Power
+2. Temperature
+3. Security
+4. Networking
 
 ### Operational expenses
 Cost to maintaining those servers also which are currently not in use. In data center some servers are in use and some are not in use currently but they need to maintain all the servers so the expenditure of maintaining inactive servers also is operational expenses.
