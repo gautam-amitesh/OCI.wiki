@@ -4,7 +4,7 @@ In **OCI** _compartment_ is a logical separation of services inside a tenancy.
 ## Navigation
 To navigate to the `compartment` inside OCI tenancy
 ```
-Navigation menu > Identity & Security > Identity > Compartments
+Navigation menu > Identity & Security > Compartments
 ```
 <img width="1918" height="71" alt="image" src="https://github.com/user-attachments/assets/12102f4d-42f3-40f2-b58b-a7bcc607b8d4" />
 
