@@ -12,7 +12,7 @@ Profile > Username > Details
 ## Add user to tenancy
 From `home` page navigate to
 ```
-Navigation menu > Identity and Security > Domains > Default (Current domain) > User management > Usrs > Create
+Navigation menu > Identity and Security > Domains > Default (Current domain) > User management > Users > Create
 ```
 
 <img width="900" height="847" alt="image" src="https://github.com/user-attachments/assets/4ab965a0-770b-4a84-acae-2c9bf46ea2a7" />
