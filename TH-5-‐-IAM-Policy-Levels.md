@@ -1,5 +1,5 @@
 # IAM
-In terms of cloud **IAM** stands for _Identity and Access Management_ which is related to `Policies`. Using **policies**, we _manage access_ for groups of users within our tenancy.
+In terms of cloud **IAM** stands for _Identity and Access Management_ which is related to `Policies`. Using **policies**, we write human readable statement to define permissions for the group of users which can be given on compartment level or tenancy level.
 
 ## Levels of Policy
 In **OCI** there are four levels of policy:
