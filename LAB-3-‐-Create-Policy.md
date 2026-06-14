@@ -14,7 +14,7 @@ Navigation menu > Identity & Security > Policies
 
 ***
 
-## Providing the `inspect` policy for the `hub-group` to the `hub_compartment`
+## Providing the `inspect` policy to the `hub-group` for the `hub_compartment`
 
 * Provide `Name` and `Description` and select `hub_compartment` from `Compartment` list
 
@@ -28,7 +28,7 @@ Navigation menu > Identity & Security > Policies
 
 ***
 
-## Providing the `read` policy for the `hub-group` to the `hub_compartment`
+## Providing the `read` policy to the `hub-group` for the `hub_compartment`
 First, I removed the `inspect` policy for the `hub-group` because `read` is higher in the hierarchy, so it includes both `inspect` and `read` policies.
 
 * Provide `Name` and `Description` and select `hub_compartment` from `Compartment` list
@@ -43,7 +43,7 @@ First, I removed the `inspect` policy for the `hub-group` because `read` is high
 
 ***
 
-## Providing the `use` policy for the `hub-group` to the `hub_compute_storage_compartment`
+## Providing the `use` policy to the `hub-group` for the `hub_compute_storage_compartment`
 
 * Provide `Name` and `Description` and select `hub_compute_storage_compartment` from `Compartment` list
 
@@ -57,7 +57,7 @@ First, I removed the `inspect` policy for the `hub-group` because `read` is high
 
 ***
 
-## Providing the `manage` policy for the `hub-group` to the `hub_compute_storage_compartment`
+## Providing the `manage` policy to the `hub-group` for the `hub_compute_storage_compartment`
 First, I removed the `use` policy for the `hub-group` because `manage` is highest in the hierarchy, so it includes all `inspect`, `read`, and `use` policies.
 
 * Provide `Name` and `Description` and select `hub_compute_storage_compartment` from `Compartment` list
