@@ -14,7 +14,9 @@ Navigation menu > Identity & Security > Policies
 
 ***
 
-## Providing the `inspect` policy to the `hub-group` for the `hub_compartment`
+## Compartment level 
+
+### Providing the `inspect` policy to the `hub-group` for the `hub_compartment`
 
 * Provide `Name` and `Description` and select `hub_compartment` from `Compartment` list
 
@@ -28,7 +30,7 @@ Navigation menu > Identity & Security > Policies
 
 ***
 
-## Providing the `read` policy to the `hub-group` for the `hub_compartment`
+### Providing the `read` policy to the `hub-group` for the `hub_compartment`
 First, I removed the `inspect` policy for the `hub-group` because `read` is higher in the hierarchy, so it includes both `inspect` and `read` policies.
 
 * Provide `Name` and `Description` and select `hub_compartment` from `Compartment` list
@@ -43,7 +45,7 @@ First, I removed the `inspect` policy for the `hub-group` because `read` is high
 
 ***
 
-## Providing the `use` policy to the `hub-group` for the `hub_compute_storage_compartment`
+### Providing the `use` policy to the `hub-group` for the `hub_compute_storage_compartment`
 
 * Provide `Name` and `Description` and select `hub_compute_storage_compartment` from `Compartment` list
 
@@ -57,7 +59,7 @@ First, I removed the `inspect` policy for the `hub-group` because `read` is high
 
 ***
 
-## Providing the `manage` policy to the `hub-group` for the `hub_compute_storage_compartment`
+### Providing the `manage` policy to the `hub-group` for the `hub_compute_storage_compartment`
 First, I removed the `use` policy for the `hub-group` because `manage` is highest in the hierarchy, so it includes all `inspect`, `read`, and `use` policies.
 
 * Provide `Name` and `Description` and select `hub_compute_storage_compartment` from `Compartment` list
@@ -69,3 +71,24 @@ First, I removed the `use` policy for the `hub-group` because `manage` is highes
 * Write policies inside `Policy Builder` and click `Create`
 
 <img width="1878" height="540" alt="image" src="https://github.com/user-attachments/assets/0505c535-465a-448e-b87c-719adc4911df" />
+
+***
+
+## Tenancy level
+`Administrators` is the group where `tenancy` owners reside, and they require the highest level of policy to manage all resources in the tenancy. There is already a policy named `Tenant Admin Policy` that provides the privilege to manage all resources. To review this policy, head over to the `Policy` page and follow the instructions below.
+
+* Change the Applied filters to `root` in my case it's `devoncloud01 (root)`
+
+<img width="1591" height="570" alt="image" src="https://github.com/user-attachments/assets/5843a9bb-1f23-41bc-9859-4e77b92fb4b4" />
+
+* Click `Tenant Admin Policy`
+
+<img width="1482" height="142" alt="image" src="https://github.com/user-attachments/assets/2a3dd238-1099-495b-a47e-e92d5d051369" />
+
+* Head over to `Statements` section
+
+<img width="1590" height="52" alt="image" src="https://github.com/user-attachments/assets/fbad0c9f-a7a6-4138-aed6-59e023f69177" />
+
+* Here you can see the policy statement written
+
+<img width="1528" height="423" alt="image" src="https://github.com/user-attachments/assets/cabc4434-6303-4be7-b3bd-5643a40799a1" />
