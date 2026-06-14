@@ -1,4 +1,5 @@
 # Policy Creation
+While creating policies, keep in mind that policies are inherited from parent to child compartments, but the reverse is not true. For example, if I grant the inspect policy to `Compartment A`, then its child compartments `Compartment A1` and `Compartment A2` will inherit it. However, if I grant the inspect policy to `Compartment A1` or `Compartment A2`, `Compartment A` will not inherit it.
 
 * Navigate to `Policies`
 ```
@@ -13,82 +14,58 @@ Navigation menu > Identity & Security > Policies
 
 ***
 
-## Create Inspect Level Policy
+## Providing the `inspect` policy for the `hub-group` to the `hub_compartment`
 
-* Provide `Name` and `Description` for the Policy
+* Provide `Name` and `Description` and select `hub_compartment` from `Compartment` list
 
-<img width="1133" height="163" alt="image" src="https://github.com/user-attachments/assets/52cb95fb-512f-4c1e-b20b-537fee2d9111" />
-
-***
-
-* Select desired `Compartment` for Policy
-
-<img width="1162" height="106" alt="image" src="https://github.com/user-attachments/assets/c20f93fc-46ff-4b73-9909-a1047758e1fa" />
+<img width="1042" height="426" alt="image" src="https://github.com/user-attachments/assets/59baee35-9b04-4a9f-8a13-7b93bc766fd8" />
 
 ***
 
 * Write policies inside `Policy Builder` and click `Create`
 
-<img width="1882" height="562" alt="image" src="https://github.com/user-attachments/assets/3abc5d42-a97d-4e1d-a8a9-533402304a0f" />
+<img width="1848" height="548" alt="image" src="https://github.com/user-attachments/assets/c35916f9-7686-4395-96f6-7e983c393137" />
 
 ***
 
-## Create Read level Policy
+## Providing the `read` policy for the `hub-group` to the `hub_compartment`
+First, I removed the `inspect` policy for the `hub-group` because `read` is higher in the hierarchy, so it includes both `inspect` and `read` policies.
 
-* Provide `Name` and `Description` for the Policy
+* Provide `Name` and `Description` and select `hub_compartment` from `Compartment` list
 
-<img width="1115" height="172" alt="image" src="https://github.com/user-attachments/assets/78d0e991-74be-43f4-b49e-de04bd6fe1bf" />
-
-***
-
-* Select desired `Compartment` for Policy
-
-<img width="1137" height="98" alt="image" src="https://github.com/user-attachments/assets/de6509bc-25e4-4b15-8184-686d11fa2b93" />
+<img width="1102" height="420" alt="image" src="https://github.com/user-attachments/assets/7143d0cb-1bb8-4bde-8e47-1c645219a4d0" />
 
 ***
 
 * Write policies inside `Policy Builder` and click `Create`
 
-<img width="1882" height="547" alt="image" src="https://github.com/user-attachments/assets/6c359e60-4819-44f4-bba8-f12f1df092d2" />
+<img width="1877" height="533" alt="image" src="https://github.com/user-attachments/assets/36a8e5a7-fbde-4f6e-9b6e-6c3f3a2eefed" />
 
 ***
 
-## Create Use level Policy
+## Providing the `use` policy for the `hub-group` to the `hub_compute_storage_compartment`
 
-* Provide `Name` and `Description` for the Policy
+* Provide `Name` and `Description` and select `hub_compute_storage_compartment` from `Compartment` list
 
-<img width="1137" height="167" alt="image" src="https://github.com/user-attachments/assets/12ef87fd-7d67-432f-9330-1e4613cb9433" />
-
-***
-
-* Select desired `Compartment` for Policy
-
-<img width="1142" height="83" alt="image" src="https://github.com/user-attachments/assets/5690f0d9-aee7-4209-a84a-eba52a97220f" />
+<img width="1107" height="431" alt="image" src="https://github.com/user-attachments/assets/bd35dfc0-8d7d-4389-af42-56becdcea22b" />
 
 ***
 
 * Write policies inside `Policy Builder` and click `Create`
 
-<img width="1872" height="527" alt="image" src="https://github.com/user-attachments/assets/196ccc04-4c18-4890-9648-e7772df7773f" />
+<img width="1877" height="530" alt="image" src="https://github.com/user-attachments/assets/c45fe26f-ddfc-46bb-8565-685586be8eec" />
 
 ***
 
-# Create Manage level Policy
+## Providing the `manage` policy for the `hub-group` to the `hub_compute_storage_compartment`
+First, I removed the `use` policy for the `hub-group` because `manage` is highest in the hierarchy, so it includes all `inspect`, `read`, and `use` policies.
 
-* Provide `Name` and `Description` for the Policy
+* Provide `Name` and `Description` and select `hub_compute_storage_compartment` from `Compartment` list
 
-<img width="1128" height="168" alt="image" src="https://github.com/user-attachments/assets/f96eb2dc-e331-4430-86af-0b2d9a658a83" />
-
-***
-
-* Select desired `Compartment` for Policy
-
-<img width="1143" height="91" alt="image" src="https://github.com/user-attachments/assets/ab1ddf69-0a5b-450a-b444-6f3cb65316a2" />
+<img width="1107" height="431" alt="image" src="https://github.com/user-attachments/assets/c4bf4c3a-0a1c-47af-b2d5-f98596a3b440" />
 
 ***
 
 * Write policies inside `Policy Builder` and click `Create`
 
-<img width="1881" height="538" alt="image" src="https://github.com/user-attachments/assets/2d5d2a1f-fdb0-4306-aadc-716d5e80cdc8" />
-
-***
+<img width="1878" height="540" alt="image" src="https://github.com/user-attachments/assets/0505c535-465a-448e-b87c-719adc4911df" />
