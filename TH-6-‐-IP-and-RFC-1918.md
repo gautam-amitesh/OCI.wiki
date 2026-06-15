@@ -11,10 +11,14 @@ An IP Address is a unique 32-bit number which is written in four segments (203.0
 ### RFC 1918 (Hotfix)
 In 1996 IETF published Request For Comments (RFC) 1918. This document solved the problem of IPv4 address by presenting a new standard that designed three CLASS of IP addresses and permanently reserved each CLASS of IP addresses for different network size. There was a restriction that these addresses cannot be routed on the public internet.
 
-* CLASS of IP Addresses:
-  - CLASS A: 10.0.0.0 to 10.255.255.255 (used by large enterprises and corporate networks)
-  - CLASS B: 172.16.0.0 to 172.31.255.255 (used by medium-sized networks, often in data centers or virtual machines)
-  - CLASS C: 192.168.0.0 to 192.168.255.255 (default for almost all home routers and small networks)
+* Every IP network is defined by two mandatory limits (not assignable to any individual system):
+  - Network ID (first address) eg. 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16
+  - Broadcast ID (last address) eg. 10.255.255.255/8, 172.31.255.255/12, and 192.168.255.255/16
+
+* CLASS of IP Addresses (IP Addresses are assigned between Network ID and Broadcast ID):
+  - CLASS A: 10.0.0.0/8 to 10.255.255.255/8 (used by large enterprises and corporate networks)
+  - CLASS B: 172.16.0.0/12 to 172.31.255.255/12 (used by medium-sized networks, often in data centers or virtual machines)
+  - CLASS C: 192.168.0.0/16 to 192.168.255.255/16 (default for almost all home routers and small networks)
 
 * Working of RFC 1918
   - Our local devices only have private RFC 1918 addresses with which they cannot communicate with the outside internet and here comes the NAT (Network Address Translation)
