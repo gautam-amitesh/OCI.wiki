@@ -6,8 +6,11 @@ Originally IP addresses were provided in **CLASSES** (Class A, Class B, and Clas
 
 Originally, IP addresses were provided in **CLASSES** (Class A, Class B, and Class C), and every class had a specified amount of IPs. As a result, you received a massive block of addresses whether you needed that many or not, which meant there was no in‑between option to choose. This led to the huge wastage of many IPs. Then came **CIDR**, which served as the hotfix, and **subnetting** became the practical application of that fix.
 
-# IP Subnetting (Subnet Masking)
+# IP Subnetting
 Subnetting is the process of taking large block of IP addresses and mathematically slicing it into smaller networks (subnets) according to the ammount of IP addresses needed from a particular **RFC 1918 CLASS**. 
+
+## Subnet Masking
+Subnet Masking is somehow similar thing as IP Subnetting where we actually freeze some parts (eg. /8) of an 32-bit IP from the left and the rest of the parts can still be changed to get unique IPs.
 
 ## IP Subnetting with MXToolbox
 * Open this website in a new tab [MXToolbox](https://mxtoolbox.com/subnetcalculator.aspx)
