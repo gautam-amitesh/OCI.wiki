@@ -12,7 +12,7 @@ Since an IPv4 address consists of 32 bits, and each bit can have two possible va
 
 If a bit contains a value of **1 (on)**, then the decimal equivalent is 2<sup>n</sup>, where n is the **_index (0 to n)_** of the bit calculated from the right side. If the value is **0 (off)**, then the decimal equivalent is 0. To calculate the decimal value of a binary number with multiple bits, add all the decimal equivalents for every bit.
 
-<img width="812" height="552" alt="binaryIPv4AddressToDecimal drawio" src="https://github.com/user-attachments/assets/16b8552d-17a9-44e4-a068-516692d272cf" />
+<img width="801" height="541" alt="binaryIPv4AddressToDecimal drawio" src="https://github.com/user-attachments/assets/ca3582ac-b66a-4826-8d98-6965858137e2" />
 
 The above diagram also shows how an 8-bit number starts from 0 and goes up to 255, and why this limit is not from 1 to 256.
 
