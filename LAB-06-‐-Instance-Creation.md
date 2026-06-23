@@ -59,7 +59,7 @@ Navigation menu > Compute > Instances
 
       <img width="1427" height="272" alt="image" src="https://github.com/user-attachments/assets/60cb828b-6b0c-4f5c-a7b9-39f75b205771" />
 
-    - Select `Number of OCPUs` and `Amount of memory (GB)` then click `Select shape`
+    - Select **_Shape build_** (`Number of OCPUs` and `Amount of memory (GB)`) then click `Select shape`
 
       <img width="1440" height="726" alt="image" src="https://github.com/user-attachments/assets/14b8aae1-6476-4801-986b-1597761ef86d" />
 
