@@ -27,7 +27,7 @@ then Root + Compartment A must not exceed 500, Root + Compartment B must not exc
 ***
 
 ### Example demonstration:
-<img width="1432" height="974" alt="image" src="https://github.com/user-attachments/assets/212ab883-2e08-4ad8-848b-7bf43c0d67fa" />
+<img width="762" height="342" alt="image" src="https://github.com/user-attachments/assets/da47cac5-3d12-4c4f-8f15-08b4e8489389" />
 
 ## Levels of Policy
 In **OCI** there are four levels of policy:
