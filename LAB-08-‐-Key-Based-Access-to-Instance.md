@@ -57,7 +57,7 @@ To connect to an **_Oracle Cloud Infrastructure (OCI)_** instance using **_PuTTY
 
     <img width="815" height="592" alt="image" src="https://github.com/user-attachments/assets/2f242fa9-a86f-4816-a19b-d4e966fcc47b" />
 
-  - Find your `Username` in `instance details` and enter your `Username` in PuTTY and hit `Enter`
+  - Find your `Username` in `instance details` and enter your `Username` in PuTTY and hit `Enter` (we can change Username)
 
     <img width="800" height="918" alt="image" src="https://github.com/user-attachments/assets/c3e25036-505d-4805-93a6-d5a00506b9dd" />
 
