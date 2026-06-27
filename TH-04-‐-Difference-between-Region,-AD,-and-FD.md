@@ -21,3 +21,5 @@ Some times cloud provider want to build single AD due to selection criteria, are
 
 # FD
 FD stands for **Fault Domain** which is just server rooms, every AD have 3 FD to create a fail safe mechanism such that if one server have problem other servers can still perform.
+
+<img width="851" height="521" alt="image" src="https://github.com/user-attachments/assets/fe708355-618d-4689-ab47-fd6d844b58bf" />
