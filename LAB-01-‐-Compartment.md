@@ -45,3 +45,5 @@ Application compartment is the second layer of compartment. It is created to sep
 Service compartment is the third layer of compartment. It is created to separate different services for an application based on the service type. In my case `hub_compute_and_storage_compartment` and `hub_network_compartment` are service compartments inside application compartment.
 <img width="1110" height="382" alt="image" src="https://github.com/user-attachments/assets/e5a8d4eb-f742-43a7-8285-118f36ef6429" />
 <img width="1118" height="377" alt="image" src="https://github.com/user-attachments/assets/a70ddb00-9873-4fc4-9b17-da7bdbbd22a8" />
+
+<img width="762" height="342" alt="image" src="https://github.com/user-attachments/assets/fa8e83e3-e11a-4cff-85c6-3761d0580cc4" />
