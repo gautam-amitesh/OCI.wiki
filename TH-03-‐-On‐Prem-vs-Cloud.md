@@ -24,5 +24,7 @@ Cost to maintaining those servers also which are currently not in use. In data c
 3. on-prem needs physical space while cloud don't
 4. on-prem setup requires time while cloud is just like plug and play
 
+<img width="761" height="611" alt="image" src="https://github.com/user-attachments/assets/6cff725c-8d28-4183-9434-30344dd70441" />
+
 # Real life example
 You rent a fully furnished flat where you get a bed, AC, wardrobe, lights, fan, kitchen setup, and other amenities. You can shift in today, pay the rent, and start your work without worrying about the facilities or maintenance. In contrast, if you buy land, build a house, purchase furniture, electronics, kitchen utensils, and so on, it requires a longer time, greater investment, and ongoing maintenance.
