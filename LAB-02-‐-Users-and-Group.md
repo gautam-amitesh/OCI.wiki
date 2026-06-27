@@ -69,3 +69,6 @@ Click `Groups`
 View groups
 
 <img width="1542" height="736" alt="image" src="https://github.com/user-attachments/assets/955b7e11-0bdb-4976-9dec-76989efa4cfd" />
+
+
+<img width="1016" height="919" alt="image" src="https://github.com/user-attachments/assets/d978c3f5-f986-4a10-b525-a649bbf7ff3f" />
