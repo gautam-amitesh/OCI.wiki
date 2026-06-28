@@ -21,3 +21,7 @@
 # [Users & Group](https://github.com/gautam-amitesh/OCI/wiki/LAB-02-%E2%80%90-Users-and-Group)
 
 <img width="1016" height="919" alt="image" src="https://github.com/user-attachments/assets/99bb28a7-4ebd-4ce4-bbc6-17ee34c04c5f" />
+
+# VCN to Instance creation
+
+<img width="571" height="530" alt="image" src="https://github.com/user-attachments/assets/f24a0c09-8a18-4635-9746-4a71f1979578" />
