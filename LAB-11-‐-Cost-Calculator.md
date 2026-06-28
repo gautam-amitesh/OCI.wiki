@@ -83,3 +83,32 @@ Change _**country**_ according to your currency preference
       <img width="442" height="562" alt="image" src="https://github.com/user-attachments/assets/52aa187a-edee-43c6-9047-2afdeacf4ad2" />
 
       <img width="1782" height="200" alt="image" src="https://github.com/user-attachments/assets/649b0e8b-9f62-45b0-8023-27866857b2c4" />
+
+2. Cost Estimation for **Networking Service**
+
+  * Under `Services` in `Select category` dropdown select **Networking**
+
+    <img width="463" height="647" alt="image" src="https://github.com/user-attachments/assets/8037278d-ab08-41f3-a40d-c8a32ffd6542" />
+
+  * In **Virtual Cloud Networks** tile click on `Load`
+
+    <img width="401" height="332" alt="image" src="https://github.com/user-attachments/assets/394ef85c-13ff-4eb3-b876-59418d4708ef" />
+
+  * On this page configure your **_Outbound Data Transfer_** and **_Gigabyte Outbound Data Transfer Per Month_** and monitor how price changes
+
+    <img width="1792" height="491" alt="image" src="https://github.com/user-attachments/assets/d994d100-35d8-43f6-bb43-bacf875edf5c" />
+
+    - For **_Outbound Data Transfer - Originating in North America, Europe, and UK_** free till `10240` **_Gigabyte Outbound Data Transfer Per Month_** 
+above this limit **_Gigabyte Outbound Data Transfer Per Month Unit price: ₹0.80752125_**
+
+      <img width="1787" height="580" alt="image" src="https://github.com/user-attachments/assets/b121a4e8-5130-451f-9be7-930bb4194dcb" />
+
+    - For **_Outbound Data Transfer - Originating in APAC, Japan, and South America_** free till `10240` **_Gigabyte Outbound Data Transfer Per Month_** 
+above this limit **_Gigabyte Outbound Data Transfer Per Month Unit price: ₹2.3750625_**
+
+      <img width="1782" height="577" alt="image" src="https://github.com/user-attachments/assets/878f0cd8-78fe-4789-97c3-629d489fc45a" />
+
+    - For **_Outbound Data Transfer - Originating in Middle East and Africa_** free till `10240` **_Gigabyte Outbound Data Transfer Per Month_** 
+above this limit **_Gigabyte Outbound Data Transfer Per Month Unit price: ₹4.750125_**
+
+      <img width="1782" height="577" alt="image" src="https://github.com/user-attachments/assets/57237fdd-07de-4ff8-800e-c5164839a918" />
