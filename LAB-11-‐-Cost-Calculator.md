@@ -5,7 +5,7 @@ In **_Oracle Cloud Infrastructure_**, compute and storage are essentially infini
 
   <img width="1191" height="542" alt="image" src="https://github.com/user-attachments/assets/eddf6e6b-85dd-4879-9599-743ad181ee94" />
 
-- On the _Documentation_ page click on [Cost Estimator Generation 2](https://www.oracle.com/cloud/cost-estimator.html) it opens _cost estimator_
+- On the _Documentation_ page click on [Cost Estimator Generation 2](https://www.oracle.com/cloud/cost-estimator.html) which will open _cost estimator_
 
   <img width="1592" height="1027" alt="image" src="https://github.com/user-attachments/assets/bb7cae2a-baee-47e2-995b-dda45abd8e25" />
 
@@ -40,9 +40,11 @@ Change _**country**_ according to your currency preference
 
     <img width="1772" height="772" alt="image" src="https://github.com/user-attachments/assets/bbb993e0-ba39-4e96-a440-d111a9400ada" />
 
-    - Processor: **_Ampere_** (Free)
+    - Processor: **_Ampere_** (Free for **_VM.Standard.A1.Flex_**)
 
       <img width="1781" height="425" alt="image" src="https://github.com/user-attachments/assets/4cbcf349-792e-4189-b462-3bdb6c7024f5" />
+
+      <img width="1782" height="433" alt="image" src="https://github.com/user-attachments/assets/6a51a7e6-e73a-4841-a3e6-e4d5bfe11c2a" />
 
     - Processor: **_AMD_** (cheaper)
 
