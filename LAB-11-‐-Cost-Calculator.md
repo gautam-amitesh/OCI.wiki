@@ -40,7 +40,7 @@ Change _**country**_ according to your currency preference
 
     <img width="1772" height="772" alt="image" src="https://github.com/user-attachments/assets/bbb993e0-ba39-4e96-a440-d111a9400ada" />
 
-    - Processor: **_Ampere_** (Free for **_VM.Standard.A1.Flex_**)
+    - Processor: **_Ampere_** (Each tenancy gets the first 3,000 OCPU hours and 18,000 GB hours per month for free to create Ampere A1 Compute instances.)
 
       <img width="1781" height="425" alt="image" src="https://github.com/user-attachments/assets/4cbcf349-792e-4189-b462-3bdb6c7024f5" />
 
