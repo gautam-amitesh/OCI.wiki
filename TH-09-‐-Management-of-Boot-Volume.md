@@ -1,0 +1,29 @@
+# Boot Volume
+
+A **Boot Volume** is a storage device that contains the operating system, or image, that's used to boot a compute instance. In **_Linux_** everything is a _file_, _directory_ or _device files_ and to boot a _Linux OS_ boot volume should follow the same notion. **Filesystem Hierarchy Standard (FHS)** defines the structure of these _file_, _directory_, and _device files_ in _UNIX-like operating system_ (eg. Linux OS).
+
+## File System Hierarchy
+
+## Linux File System
+
+1. `/`: This is the root directory which is considered as the top-level directory in the hierarchy because this is the main-entry point to the volume. Only **_root user_** have privilege to modify the content of this directory.
+
+   * <img width="1527" height="77" alt="image" src="https://github.com/user-attachments/assets/7f35b5ee-1e10-4dfd-ab0a-0dc202629f95" />
+
+2. `/root`: This is the home directory for **_root user_** which is inaccessible to non-root users.
+
+   * <img width="1401" height="96" alt="image" src="https://github.com/user-attachments/assets/bf543c44-c61c-43ac-bb4c-6f49f655809a" />
+
+   * <img width="618" height="100" alt="image" src="https://github.com/user-attachments/assets/2bfcfcb6-8130-4843-ac87-af8760b823df" />
+
+   * <img width="1012" height="143" alt="image" src="https://github.com/user-attachments/assets/5e0490d5-7543-4033-9b91-aaba322f710e" />
+
+3. `/home`: This is the home directory for **_non-root users_** where for each user there is a directory which is only accessible to the **_root user_** and the **_owner_** of that directory.
+
+   * <img width="507" height="81" alt="image" src="https://github.com/user-attachments/assets/be822146-f90f-4240-b1d7-41cbf820e800" />
+
+   * <img width="602" height="186" alt="image" src="https://github.com/user-attachments/assets/b7db2f46-b8f7-4361-9d33-3167512c792b" />
+
+   * <img width="848" height="182" alt="image" src="https://github.com/user-attachments/assets/a77c54da-27d2-4c73-9bf7-cc4145a15870" />
+
+4. `/bin`: This directory contains commands 
