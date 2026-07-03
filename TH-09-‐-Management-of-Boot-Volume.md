@@ -29,3 +29,9 @@ A **Boot Volume** is a storage device that contains the operating system, or ima
 4. `/bin`: This stands for **_binaries_** and this directory contains executable programs (commands) that are needed for all users to operate system.
 
    * <img width="1233" height="767" alt="image" src="https://github.com/user-attachments/assets/5f882101-801c-4ecc-98bc-2916f1193164" />
+
+5. `/sbin`: This stands for **_system binaries_** and this directory contains executable programs (commands) which can only be used by root users to configure, maintain, and troubleshoot the OS.
+
+   * <img width="1118" height="671" alt="image" src="https://github.com/user-attachments/assets/a86e5761-d589-45a7-8b60-8f8ae6d2811c" />
+
+6. `/proc`: This stands for **_process information_** and unlike other directories it's not a real directory istead it's a **_virtual file system_** created inside RAM due to which it is volatile. **_Process_** are denoted by _process id_ and **_Hardware and Kernel Data_** are text files.
