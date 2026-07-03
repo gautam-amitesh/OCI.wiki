@@ -26,4 +26,6 @@ A **Boot Volume** is a storage device that contains the operating system, or ima
 
    * <img width="848" height="182" alt="image" src="https://github.com/user-attachments/assets/a77c54da-27d2-4c73-9bf7-cc4145a15870" />
 
-4. `/bin`: This directory contains commands 
+4. `/bin`: This stands for **_binaries_** and this directory contains executable programs (commands) that are needed for all users to operate system.
+
+   * <img width="1233" height="767" alt="image" src="https://github.com/user-attachments/assets/5f882101-801c-4ecc-98bc-2916f1193164" />
