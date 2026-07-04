@@ -18,7 +18,7 @@ A **Boot Volume** is a storage device that contains the operating system, or ima
 
    * <img width="1012" height="143" alt="image" src="https://github.com/user-attachments/assets/5e0490d5-7543-4033-9b91-aaba322f710e" />
 
-3. `/home`: This is the home directory for **_non-root users_** where for each user there is a directory which is only accessible to the **_root user_** and the **_owner_** of that directory.
+3. `/home`: This directory is **_block volume_** which is reserved for all **_non-root users_** where for each user there is a subdirectory inside `/home` directory which is only accessible to the **_root user_** and the **_owner_** of that subdirectory.
 
    * <img width="507" height="81" alt="image" src="https://github.com/user-attachments/assets/be822146-f90f-4240-b1d7-41cbf820e800" />
 
@@ -26,11 +26,11 @@ A **Boot Volume** is a storage device that contains the operating system, or ima
 
    * <img width="848" height="182" alt="image" src="https://github.com/user-attachments/assets/a77c54da-27d2-4c73-9bf7-cc4145a15870" />
 
-4. `/bin`: This stands for **_binaries_** and this directory contains executable programs (commands) that are needed for all users to operate system.
+4. `/bin`: This stands for **_binaries_** and this directory contains executables (command binaries) that are needed to boot, repair, and recover the OS. So, it's accessible to all users.
 
    * <img width="1233" height="767" alt="image" src="https://github.com/user-attachments/assets/5f882101-801c-4ecc-98bc-2916f1193164" />
 
-5. `/sbin`: This stands for **_system binaries_** and this directory contains executable programs (commands) which can only be used by root users to configure, maintain, and troubleshoot the OS.
+5. `/sbin`: This stands for **_system binaries_** and this directory contains executables (command binaries) which can only be used by root users to configure, maintain, and troubleshoot the OS.
 
    * <img width="1118" height="671" alt="image" src="https://github.com/user-attachments/assets/a86e5761-d589-45a7-8b60-8f8ae6d2811c" />
 
