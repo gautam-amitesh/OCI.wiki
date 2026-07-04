@@ -35,3 +35,26 @@ A **Boot Volume** is a storage device that contains the operating system, or ima
    * <img width="1118" height="671" alt="image" src="https://github.com/user-attachments/assets/a86e5761-d589-45a7-8b60-8f8ae6d2811c" />
 
 6. `/proc`: This stands for **_process information_** and unlike other directories it's not a real directory istead it's a **_virtual file system_** created inside RAM due to which it is volatile. **_Process_** are denoted by _process id_ and **_Hardware and Kernel Data_** are text files.
+
+   * <img width="1877" height="448" alt="image" src="https://github.com/user-attachments/assets/ebb3564d-9801-4dbb-9f70-873c53317803" />
+
+7. `/boot`: This directory is responsible for booting an OS which means it contains **_Linux Kernel, Initial RAM Filesystem, bootloader configuration_**, etc.
+
+   - **_Linux Kernel_**: manages hardware and system resources
+   - **_Initial RAM Filesystem_**: volatile compressed root filesystem that loads actual root filesystem and after mounting it vanishes from memory
+   - **_bootloader configuration_**: tells the bootloader where the kernel is and what options to pass, eg. GRUB & efi
+
+   * <img width="1530" height="227" alt="image" src="https://github.com/user-attachments/assets/97328ca5-e4e1-4955-ac38-6d8c7c486d5b" />
+
+8. `/dev`: This directory contain **_device files_** which act as an interface between software and hardware like _hard disk, printer and audio devices_. Data is transmitted into hardware in two ways **_blocks_** (hard drive) and **_characters_** (mic & speaker).
+
+   * <img width="1822" height="410" alt="image" src="https://github.com/user-attachments/assets/17ba0500-5d57-4a3e-99e9-82698604040b" />
+   - **blocks** represented by `b`
+   * <img width="822" height="108" alt="image" src="https://github.com/user-attachments/assets/50939a4a-a9f6-4275-ac0b-d464130f4aef" />
+   - **characters** represented by `c`
+   * <img width="832" height="102" alt="image" src="https://github.com/user-attachments/assets/665dac97-8425-48dc-8fa1-f07dd2d3340e" />
+
+9. `/mnt`: This is **_mount directory_** where system administrator manually mount temporary filesystem like physical or virtual data storage device.
+
+10. `/media`: This is a directory where OS dynamically mount the removal data storage device temporarily and unmount when removed.
+
