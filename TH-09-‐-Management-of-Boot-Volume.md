@@ -58,3 +58,12 @@ A **Boot Volume** is a storage device that contains the operating system, or ima
 
 10. `/media`: This is a directory where OS dynamically mount the removal data storage device temporarily and unmount when removed.
 
+11. `/etc`: This directory contains system-wide **_editable text configuration_** files responsible for managing the system.
+
+   * <img width="1557" height="918" alt="image" src="https://github.com/user-attachments/assets/9e82891d-4c59-427c-bd80-9410966db12c" />
+   - `/etc/passwd`: It keeps essential information(users and their default shells) about all user accounts on the system.
+     * <img width="1718" height="830" alt="image" src="https://github.com/user-attachments/assets/409a54bd-ff11-48e8-a4ee-a7517e300dd7" />
+   - `/etc/fstab`: The file system table is a configuration file that guides the system how to mount and integrate a physical or virtual storage device into actual **_FSH_** at boot time.
+     * <img width="1516" height="738" alt="image" src="https://github.com/user-attachments/assets/128e6ae2-50ff-45fe-a62d-b8fa5a1481c4" />
+   - `/etc/hosts`: This configuration file is used to map IP Addresses to hostnames which acts as a local DNS resolver and hence it's mostly used in local development.
+     * <img width="1121" height="110" alt="image" src="https://github.com/user-attachments/assets/09ccd0a9-b450-4e07-85aa-1d17361d772d" />
