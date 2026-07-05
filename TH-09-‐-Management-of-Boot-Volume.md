@@ -67,3 +67,14 @@ A **Boot Volume** is a storage device that contains the operating system, or ima
      * <img width="1516" height="738" alt="image" src="https://github.com/user-attachments/assets/128e6ae2-50ff-45fe-a62d-b8fa5a1481c4" />
    - `/etc/hosts`: This configuration file is used to map IP Addresses to hostnames which acts as a local DNS resolver and hence it's mostly used in local development.
      * <img width="1121" height="110" alt="image" src="https://github.com/user-attachments/assets/09ccd0a9-b450-4e07-85aa-1d17361d772d" />
+
+12. `/srv`: It stands for **_service_** and this directory store **_site-specific data_** that is served by the system in simple language this directory is responsible for storing the data and files that our system (server) is actively serving to others.
+
+   - **Web Servers**: `/srv/www` (store HTML, CSS, and PHP files)
+   - **FTP Servers**: `/srv/ftp` (store files available for download via **_File Transfer Protocol_**)
+   - **Version Control**: `/srv/git` (to host git repository)
+   - **File Sharing**: `/srv/samba` or `/srv/nfs` (local network file sharing)
+
+13. `/sys`: It stands for **_system_** and this directory is a virtual filesystem that provides an interface (information about connected hardware devices, their drivers, and their hierarchical relationships) to the Linux kernel by generating files dynamically in RAM by the kernel on system boot.
+
+14. 
