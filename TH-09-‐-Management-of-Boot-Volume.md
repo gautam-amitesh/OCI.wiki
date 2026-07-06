@@ -4,7 +4,7 @@ A **Boot Volume** is a storage device that contains the operating system, or ima
 
 ## File System Hierarchy
 
-<img width="270" height="507" alt="image" src="https://github.com/user-attachments/assets/d9c5a3d6-4d52-4e41-8753-b70f393288f6" />
+<img width="338" height="720" alt="Linux FHS drawio" src="https://github.com/user-attachments/assets/7ae90f45-3316-4b74-b9db-24bfc75194a6" />
 
 ## Linux File System
 
