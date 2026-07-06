@@ -1,6 +1,6 @@
 # Boot Volume
 
-A **Boot Volume** is a storage device that contains the operating system, or image, that's used to boot a compute instance. In **_Linux_** everything is a _file_, _directory_ or _device files_ and to boot a _Linux OS_ boot volume should follow the same notion. **Filesystem Hierarchy Standard (FHS)** defines the structure of these _file_, _directory_, and _device files_ in _UNIX-like operating system_ (eg. Linux OS).
+A **Boot Volume** is a storage device that contains the operating system, or image, that's used to boot a compute instance. In **_Linux_** everything is a _file_, _directory_ or _device files_ and to boot a _Linux OS_, boot volume should follow the same notion. **Filesystem Hierarchy Standard (FHS)** defines the structure of these _file_, _directory_, and _device files_ in _UNIX-like operating system_ (eg. Linux OS).
 
 ## File System Hierarchy
 
@@ -102,7 +102,7 @@ A **Boot Volume** is a storage device that contains the operating system, or ima
 
 ## Maintenance of File System
 
-From the above **_FSH_** we can only do maintenance operations in below file systems:
+From the above **File System** we can only do maintenance operations in below file systems:
 
 1. `/home`
    * <img width="682" height="257" alt="image" src="https://github.com/user-attachments/assets/8457cfbe-6022-4cd8-a6b9-96968bbfe371" />
