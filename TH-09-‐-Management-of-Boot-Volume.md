@@ -30,7 +30,7 @@ A **Boot Volume** is a storage device that contains the operating system, or ima
 
 4. `/bin` (shortcut for `/usr/bin`): This stands for **_binaries_** and this directory contains executables (command binaries) that are needed to boot, repair, and recover the OS. So, it's accessible to all users.
 
-   * <img width="1233" height="767" alt="image" src="https://github.com/user-attachments/assets/5f882101-801c-4ecc-98bc-2916f1193164" />
+   * <img width="1118" height="671" alt="Screenshot 2026-07-03 153431" src="https://github.com/user-attachments/assets/73f723de-2ef4-4b12-aaae-46cda3ee8cf8" />
 
 5. `/sbin` (shortcut for `/usr/sbin`): This stands for **_system binaries_** and this directory contains executables (command binaries) which can only be used by root users to configure, maintain, and troubleshoot the OS.
 
