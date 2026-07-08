@@ -30,11 +30,11 @@ A **Boot Volume** is a storage device that contains the operating system, or ima
 
 4. `/bin` (shortcut for `/usr/bin`): This stands for **_binaries_** and this directory contains executables (command binaries) that are needed to boot, repair, and recover the OS. So, it's accessible to all users.
 
-   * <img width="1118" height="671" alt="Screenshot 2026-07-03 153431" src="https://github.com/user-attachments/assets/73f723de-2ef4-4b12-aaae-46cda3ee8cf8" />
+   * <img width="1252" height="747" alt="Screenshot 2026-07-03 152849" src="https://github.com/user-attachments/assets/fbc6e4a9-8939-447d-8b32-3cf952462f0a" />
 
 5. `/sbin` (shortcut for `/usr/sbin`): This stands for **_system binaries_** and this directory contains executables (command binaries) which can only be used by root users to configure, maintain, and troubleshoot the OS.
 
-   * <img width="1118" height="671" alt="image" src="https://github.com/user-attachments/assets/a86e5761-d589-45a7-8b60-8f8ae6d2811c" />
+   * <img width="1118" height="671" alt="Screenshot 2026-07-03 153431" src="https://github.com/user-attachments/assets/2765e719-b305-456e-ad9c-b1e9eb9799d7" />
 
 6. `/proc`: This stands for **_process information_** and unlike other directories it's not a real directory istead it's a **_virtual file system_** created inside RAM due to which it is volatile. **_Process_** are denoted by _process id_ and **_Hardware and Kernel Data_** are text files.
 
