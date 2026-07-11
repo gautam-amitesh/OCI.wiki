@@ -48,3 +48,9 @@ Navigation menu > Storage > Block Volumes
 
 9. Finally click on `Create block volume`
    * <img width="516" height="92" alt="image" src="https://github.com/user-attachments/assets/cc4f1e05-488e-4cd7-9bf1-9ade87ca8b61" />
+
+## Attach Block Volume to an Instance
+```
+Navigation menu > Storage > Block volumes
+```
+1. On the **Block volumes** page in the right side of  click on compartment selection dropdown  `Create block volume`
