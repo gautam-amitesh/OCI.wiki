@@ -53,4 +53,14 @@ Navigation menu > Storage > Block Volumes
 ```
 Navigation menu > Storage > Block volumes
 ```
-1. On the **Block volumes** page in the right side of  click on compartment selection dropdown  `Create block volume`
+1. On the **Block volumes** page in the right side of **_Applied filters_** click on compartment selection dropdown and select the storage compartment in which you created block volume.
+   * <img width="1036" height="606" alt="image" src="https://github.com/user-attachments/assets/f23bcf8b-a221-4a7c-a035-3fa4d75f785b" />
+
+2. Now click on the block volume name
+   * <img width="1482" height="112" alt="image" src="https://github.com/user-attachments/assets/e4cd6fe4-ef5d-4cd6-85f1-ca4bcc306747" />
+
+3. On the new page click on `Attached instances`
+   * <img width="1547" height="500" alt="image" src="https://github.com/user-attachments/assets/b4397b49-0c3c-4dc3-9989-e63ef2a8b43e" />
+
+4. Click on `Attach to instance`
+   * <img width="1528" height="562" alt="image" src="https://github.com/user-attachments/assets/85e41565-bad7-41b6-a119-578b0a55d5d7" />
