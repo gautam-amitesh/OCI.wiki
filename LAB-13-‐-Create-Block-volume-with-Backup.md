@@ -105,4 +105,98 @@ lsblk
    * <img width="773" height="252" alt="image" src="https://github.com/user-attachments/assets/40ba6d60-40a9-4a8f-aeb2-88a2417a113a" />
    * <img width="1058" height="332" alt="image" src="https://github.com/user-attachments/assets/730b09d3-4146-48d9-8b9c-b17d6bb468dc" />
 
-5. 
+## Mounting Block Volumes for Immediate Use
+<img width="464" height="571" alt="image" src="https://github.com/user-attachments/assets/bd1a9096-e783-4690-b36c-884e953a2ba0" />
+
+1. Create a new partition
+   * Format the disk with `fdisk /dev/sdb` command, and type `m` for help
+     ```
+     sudo su root
+     fdisk /dev/sdb
+     ```
+     - <img width="951" height="317" alt="image" src="https://github.com/user-attachments/assets/74dd26cd-7704-4931-8c94-5513156a151d" />
+     - <img width="747" height="885" alt="image" src="https://github.com/user-attachments/assets/f36bb19e-e47b-4c70-8ead-89564333640e" />
+
+   * Type `n` and hit enter to create new partition then it will ask few values leave all to default and just hit enter finaly you will see a message _Created a new partition ..._ then type `w` and hit enter
+     - <img width="1163" height="432" alt="image" src="https://github.com/user-attachments/assets/185bf74d-d6a7-4cd3-8ea7-f64cb7e3930d" />
+
+2. Create a **_Physical Volume (PV)_**
+   * Create PV using `pvcreate /dev/sdb1`
+     ```
+     pvcreate /dev/sdb1
+     ```
+     - <img width="780" height="80" alt="image" src="https://github.com/user-attachments/assets/567007ec-8987-4e71-b75a-9588eda9e66c" />
+
+   * Verify using `pvdisplay /dev/sdb1`
+     ```
+     pvdisplay /dev/sdb1
+     ```
+     - <img width="881" height="316" alt="image" src="https://github.com/user-attachments/assets/4f25cb98-1b4a-4153-8c9a-0f4a5a1b9451" />
+
+3. Create a **_Volume Group (VG)_**
+   * Create VG using `vgcreate vg_u01 /dev/sdb1`
+     ```
+     vgcreate vg_u01 /dev/sdb1
+     ```
+     - <img width="773" height="77" alt="image" src="https://github.com/user-attachments/assets/a6f2c70c-66a5-4dca-af6d-30daa5299bb1" />
+
+   * Verify VG creation using `vgdisplay vg_u01` which also display number of **_Physical Extent (PE)_**
+     ```
+     vgdisplay vg_u01
+     ```
+     - <img width="900" height="533" alt="image" src="https://github.com/user-attachments/assets/e71109b2-9c8a-41ce-b9d0-9bd64486a0d2" />
+
+4. Create a **_Logical Volume (LV)_** and map it to our **_Volume Group (VG)_**
+   ```
+   lvcreate -l 12799 -n lv_u01 vg_u01
+   ```
+   * `-l 12799`: Specifies the size of the logical volume in Logical Extents (LE)
+   * `-n lv_u01`: The name flag
+   - <img width="872" height="51" alt="image" src="https://github.com/user-attachments/assets/b657c5e1-b795-45af-86bb-be3c5a604cd2" />
+   * Here the number 12799 represent the number of **_Physical Extent (PE)_** in `vg_u01`. Each extent is typically 4MB, so this coluld create a LV of approximately 49.99GB (12799 extents * 4MB per extent).
+   * To check the size of created LV run `lsblk`
+   - <img width="810" height="302" alt="image" src="https://github.com/user-attachments/assets/14f71b6b-8266-4a73-8108-8358384c3cfa" />
+   ```
+   ls -l /dev/mapper/vg_u01-lv_u01
+   ```
+   - <img width="1055" height="85" alt="image" src="https://github.com/user-attachments/assets/7dd14c1d-81e1-4544-83cd-fe55cef24527" />
+   * Logical volume is created inside our volume group.
+
+5. Format this LV using a file system
+   ```
+   mkfs.ext4 /dev/mapper/vg_u01-lv_u01
+   ```
+   - <img width="1111" height="333" alt="image" src="https://github.com/user-attachments/assets/3019f52b-4c16-4728-a156-ba1505fb9aa4" />
+
+6. Create a directory and mount the ext4 file syustem LV
+   ```
+   mkdir /u01
+   lsblk
+   ```
+   - <img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/54f8b275-4cf0-420e-8552-c073ebbdba77" />
+
+   ```
+   mount -t ext4 /dev/mapper/vg_u01-lv_u01 /u01
+   df -h
+   ```
+   - <img width="1061" height="382" alt="image" src="https://github.com/user-attachments/assets/4c0904c9-87c3-4ae6-a0e9-b9418b82cd62" />
+   * Here we can see the LV is mounted at newly created mount point `/u01`
+
+## Mounting Block Volumes Permanently
+It is important to permanently mount a volume in `/etc/fstab` or else after server reebot the temporarily mounted volume will be unmounted
+   ```
+   vi /etc/fstab
+   ```
+   - <img width="1512" height="761" alt="image" src="https://github.com/user-attachments/assets/1b4a60aa-7e0a-4ac9-8bec-a4834fe62fb7" />
+
+   * Here add `/dev/mapper/vg_u01-lv_u01 /u01 ext4 defaults,_netdev,nofail 0 2` after the last line of `fstab` file and to write & quit type `:wq`
+   ```
+   /dev/mapper/vg_u01-lv_u01 /u01 ext4 defaults,_netdev,nofail 0 2
+   ```
+   ```
+   :wq
+   ```
+   - <img width="1503" height="1103" alt="image" src="https://github.com/user-attachments/assets/2630112a-a7cb-40e0-a174-b6f150553604" />
+
+   * Use `mount -a` command (or `mount --all`) to mount all filesystems defined in the system's filesystem table (`/etc/fstab`) that are not already mounted. To verify reboot the server and use `df -h` command and see if the **_BV_** is automatically mounted or not.
+   - <img width="1061" height="377" alt="image" src="https://github.com/user-attachments/assets/7d2a44e9-d06c-4f23-a818-84b77c494ef3" />
