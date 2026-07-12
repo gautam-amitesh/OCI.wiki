@@ -49,7 +49,7 @@ Navigation menu > Storage > Block Volumes
 9. Finally click on `Create block volume`
    * <img width="516" height="92" alt="image" src="https://github.com/user-attachments/assets/cc4f1e05-488e-4cd7-9bf1-9ade87ca8b61" />
 
-## Attach Block Volume to an Instance
+## Attach Block Volume to an Instance in OCI
 ```
 Navigation menu > Storage > Block volumes
 ```
@@ -64,3 +64,45 @@ Navigation menu > Storage > Block volumes
 
 4. Click on `Attach to instance`
    * <img width="1528" height="562" alt="image" src="https://github.com/user-attachments/assets/85e41565-bad7-41b6-a119-578b0a55d5d7" />
+
+5. Select **_Attachment type_**
+   * <img width="1476" height="281" alt="image" src="https://github.com/user-attachments/assets/9271bcbd-3984-460d-b8f2-c58ab5fa5762" />
+   * `iSCSI`: Difficult to setup but provides maximum performance and compatible with **_Bare Metal_** & **_Virtual Machines_**
+   * `Paravirtualized`: Easy to setup and provides good performance but only compatible with **_Virtual Machines_**
+
+6. Select **_Access type_**
+   * <img width="1463" height="277" alt="image" src="https://github.com/user-attachments/assets/80ab9e7f-bb7c-46ad-89ef-467bfdf76fb8" />
+
+7. Select **_Instance_**
+   * <img width="1042" height="560" alt="image" src="https://github.com/user-attachments/assets/d84e00f5-0c25-4f88-b261-8479de6ee31c" />
+   * Choose compute compartment name from the dropdown
+     * <img width="1010" height="252" alt="image" src="https://github.com/user-attachments/assets/164d5a4a-65bc-405a-b8d5-ed4ca0cc5327" />
+   * Choose instance name
+     * <img width="1010" height="142" alt="image" src="https://github.com/user-attachments/assets/f3d3775b-8c8b-413c-bc5c-9b099f316c43" />
+
+8. Click `Attach` and it will ask you to run the block volume's iscsi commands.
+   * <img width="358" height="102" alt="image" src="https://github.com/user-attachments/assets/c9442187-1233-4170-b9fa-39e48e3630d8" />
+   * <img width="740" height="270" alt="image" src="https://github.com/user-attachments/assets/b2b44609-a53d-4545-ac11-c1e4ec236478" />
+
+## Attach Block Volume to an Instance via PuTTY
+1. Open **_PuTTY_** and check existing volumes in the server using `lsblk`(list block devices) this displays detailed information about all available storage devices
+```
+lsblk
+```
+   * <img width="792" height="283" alt="image" src="https://github.com/user-attachments/assets/b23422a5-9515-4e43-8bcb-322b5c5f8508" />
+   * **_sda_** is a disk inside which there are three partitions _sda1_, _sda2_, and _sda3_
+
+2. To attach or detach run iSCSI commands in PuTTY terminal and to view iSCSI commands locate the instance in the list of **_Attached instances_** for a volume and click on three dots actions menu in the right and click on **_iSCSI IPv4 commands & information_**
+   * <img width="1572" height="60" alt="image" src="https://github.com/user-attachments/assets/fa8273f8-bb7e-421b-b233-f6e41b97132f" />
+   * <img width="1492" height="402" alt="image" src="https://github.com/user-attachments/assets/dda38114-7d17-4a76-b04a-cb4e665e13c9" />
+   * <img width="1486" height="420" alt="image" src="https://github.com/user-attachments/assets/6c79c125-9603-4ab8-a46c-6926c1777478" />
+   * <img width="1487" height="680" alt="image" src="https://github.com/user-attachments/assets/896eb181-9f9d-488c-bdcc-525feb388b96" />
+
+3. To attach a new block volume to an instance copy **_iSCSI attach command_** and paste into terminal and hit enter
+   * <img width="1918" height="216" alt="image" src="https://github.com/user-attachments/assets/e8399085-9c11-45e9-be2b-c3f4e86b7b66" />
+
+4. Verify attachment using `lsblk` command and also run `dh -h` to check if it's mounted and you will see it's not mounted
+   * <img width="773" height="252" alt="image" src="https://github.com/user-attachments/assets/40ba6d60-40a9-4a8f-aeb2-88a2417a113a" />
+   * <img width="1058" height="332" alt="image" src="https://github.com/user-attachments/assets/730b09d3-4146-48d9-8b9c-b17d6bb468dc" />
+
+5. 
