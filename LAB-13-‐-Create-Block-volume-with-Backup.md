@@ -101,7 +101,7 @@ lsblk
 3. To attach a new block volume to an instance copy **_iSCSI attach command_** and paste into terminal and hit enter
    * <img width="1918" height="216" alt="image" src="https://github.com/user-attachments/assets/e8399085-9c11-45e9-be2b-c3f4e86b7b66" />
 
-4. Verify attachment using `lsblk` command and also run `dh -h` to check if it's mounted and you will see it's not mounted
+4. Verify attachment using `lsblk` command and also run `df -h` to check if it's mounted and you will see it's not mounted
    * <img width="773" height="252" alt="image" src="https://github.com/user-attachments/assets/40ba6d60-40a9-4a8f-aeb2-88a2417a113a" />
    * <img width="1058" height="332" alt="image" src="https://github.com/user-attachments/assets/730b09d3-4146-48d9-8b9c-b17d6bb468dc" />
 
