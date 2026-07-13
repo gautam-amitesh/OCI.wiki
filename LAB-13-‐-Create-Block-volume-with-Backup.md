@@ -40,7 +40,7 @@ Navigation menu > Storage > Block Volumes
    * `Bronze`: Monthly incremental backups at midnight on the 1st of the month.
      - <img width="1281" height="212" alt="image" src="https://github.com/user-attachments/assets/83bcc1c4-fadf-454c-984f-2022d07d22aa" />
 
-7. In the **_Cross ad/region replication_** section you can enable it and you can select **_region_**, **_AD_**, type `Volume replica name`, and select `encryption` from the sub section `Cross region replica encryption` but to access this replica you must have an instance in same region/AD. Instead of relying on tradition backups you can create up-to-date standby replicas for disaster recovery, geographical migrations, or business expansion but only if you are subscribed to multi-region then only you can replicate over other region.
+7. In the **_Cross ad/region replication_** section you can enable it and you can select **_region_**, **_AD_**, type `Volume replica name`, and select `encryption` from the sub section `Cross region replica encryption` but to access this replica you must have an instance in same region/AD. Instead of relying on traditional backups you can create up-to-date standby replicas for disaster recovery, geographical migrations, or business expansion but only if you are subscribed to multi-region then only you can replicate over other region.
    * <img width="1547" height="682" alt="image" src="https://github.com/user-attachments/assets/6d2dfcf3-6730-4622-9125-7a9d85fcfa07" />
 
 8. In the **_Volume encryption_** section we prefer to choose `Encrypt using oracle-managed keys` but we can also choose another option `Encrypt using customer-managed keys` according to client's requirement.
