@@ -168,7 +168,7 @@ lsblk
    ```
    - <img width="1111" height="333" alt="image" src="https://github.com/user-attachments/assets/3019f52b-4c16-4728-a156-ba1505fb9aa4" />
 
-6. Create a directory and mount the ext4 file syustem LV
+6. Create a directory and mount the ext4 file system LV
    ```
    mkdir /u01
    lsblk
