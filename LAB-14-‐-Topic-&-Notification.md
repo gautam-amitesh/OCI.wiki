@@ -20,7 +20,7 @@ A **_topic_** is a communication channel for sending **_messages_** to its **_su
 
 2. On the **_Create topic_** page enter **_Topic Name_** & **_Description_**
 
-   <img width="1097" height="302" alt="image" src="https://github.com/user-attachments/assets/64505b66-b5d1-4c9c-861d-c140a4d38341" />
+   <img width="1108" height="300" alt="image" src="https://github.com/user-attachments/assets/a8b1d33d-a387-4770-a717-9af6c73ac8a9" />
 
 3. Select the compartment where the people who need to manage it already have access
 
@@ -42,8 +42,23 @@ A subscription is an endpoint for a topic. Published messages are sent to each s
 
 2. On the **_Create subscription_** page select **_Subscription topic_**
 
-   <img width="1071" height="286" alt="image" src="https://github.com/user-attachments/assets/6e3c926c-88ef-4429-be33-e0165dc0d40d" />
+   <img width="1107" height="292" alt="image" src="https://github.com/user-attachments/assets/b3b29372-bf22-498b-92b1-b4327e5bb4ed" />
 
 3. Select **_Protocol_** and fill the details accordingly
 
-   
+   <img width="1111" height="227" alt="image" src="https://github.com/user-attachments/assets/31451e37-48eb-4bc2-88fa-160136fb3f19" />
+
+4. Click `Create` at the bottom right corner
+
+   <img width="421" height="83" alt="image" src="https://github.com/user-attachments/assets/a504eedc-5c6b-4f93-ad61-24139d87febb" />
+
+5. After creating you will be redirected back to **_Subscriptions_** page here you will see the subscription is created but **_State_** will be shown _Pending_ so you need to confirm the subscription by the email you received from Oracle and after confirming **_State_** will be shown `Active`
+
+   <img width="1902" height="570" alt="image" src="https://github.com/user-attachments/assets/d944a81e-67eb-4d95-a79e-307cb52a45dd" />
+
+   <img width="600" height="657" alt="image" src="https://github.com/user-attachments/assets/eed101ef-b292-4712-9391-e31aedb0d2a4" />
+
+   <img width="712" height="872" alt="image" src="https://github.com/user-attachments/assets/16347967-de9f-4822-9eca-8d097b85af10" />
+
+   <img width="1917" height="581" alt="image" src="https://github.com/user-attachments/assets/bd1204c7-1795-4cdb-a7db-60ec1b9da1f2" />
+
