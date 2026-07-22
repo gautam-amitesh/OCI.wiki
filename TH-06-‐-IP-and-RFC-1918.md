@@ -24,5 +24,5 @@ In 1996 IETF published Request For Comments (RFC) 1918. This document solved the
   - Our local devices only have private RFC 1918 addresses with which they cannot communicate with the outside internet and here comes the NAT (Network Address Translation)
   - Our router uses NAT
   - Our system can communicate with our router with private IP
-  - When out system sends a request to the router, the router takes that request, and replaces private IP with router's public IP
+  - When our system sends a request to the router, the router takes that request, and replaces private IP with router's public IP
   - Our router sends the request to the internet, gets the response, next it routes the data back to our private IP
