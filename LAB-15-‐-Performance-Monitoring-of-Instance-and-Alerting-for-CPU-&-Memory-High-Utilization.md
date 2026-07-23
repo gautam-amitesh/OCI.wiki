@@ -101,3 +101,28 @@ Navigation menu > Compute > Instances > instance details (eg. bastion-server1) >
 9. Review the details and click `Create`
 
    <img width="1890" height="66" alt="image" src="https://github.com/user-attachments/assets/23de26f2-6c1f-4b47-bad7-de1024e053cb" />
+
+## What to do when you receive notication regarding high utilization?
+
+First of all we monitor the metrics and if every thing appears normal then it's okay but if the issue still persists we immediately increase the configuration (Number of OCPUs/Amount of Memory) of instance.
+
+- Navigation
+```
+Navigation menu > Compute > Instances > instance details (eg. bastion-server1) > Actions > More actions > Edit
+```
+
+- Scroll down on the **_Edit instance_** page where you will find **_Shape name_** click `Expand` button 
+
+  <img width="1470" height="292" alt="image" src="https://github.com/user-attachments/assets/5904795e-c92b-4ee0-909b-a7f6174ef9ec" />
+
+- Increase **_Number of OCPUs_** or **_Amount of memory_** as required
+
+  <img width="1425" height="582" alt="image" src="https://github.com/user-attachments/assets/373c8f5d-78a2-402b-b249-69a8da7a284b" />
+
+  <img width="1045" height="196" alt="image" src="https://github.com/user-attachments/assets/3cabc69f-0764-4b53-9a64-818c0b597879" />
+
+- Click `Save changes` and it will ask you to **_Reboot instance_** click on `Reboot instance`
+
+  <img width="402" height="83" alt="image" src="https://github.com/user-attachments/assets/117ab056-25b3-423b-bdff-c6b1dbb92783" />
+
+  <img width="1477" height="898" alt="image" src="https://github.com/user-attachments/assets/9fb797a3-00df-483b-a2e4-ebda45440ef3" />
