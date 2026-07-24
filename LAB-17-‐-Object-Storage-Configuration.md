@@ -80,3 +80,139 @@ There are two types of data [Structured Data](https://www.oracle.com/in/big-data
 
     <img width="1506" height="203" alt="image" src="https://github.com/user-attachments/assets/8a26b3d4-4396-4d5b-8c0b-17b0c925fbb5" />
 
+# Uploading Objects
+
+1. **Navigation**
+
+   ```
+   Bucket details (bucket-20260724-0945) > Objects
+   ```
+
+   <img width="1546" height="665" alt="image" src="https://github.com/user-attachments/assets/1ac05c1f-c81c-48c6-9000-30b1bc7be2d4" />
+
+2. Click `Upload objects`
+
+   <img width="455" height="222" alt="image" src="https://github.com/user-attachments/assets/65db040f-71bb-447b-b9e4-bd4e6e7c2a6a" />
+
+3. On **Upload objects** page provide _Object name prefix_ for more accessibility but this field is not required
+
+   <img width="1088" height="297" alt="image" src="https://github.com/user-attachments/assets/a631a943-ffdb-4349-a616-f479d12a68af" />
+
+4. Select _Storage tier_
+
+   <img width="1003" height="245" alt="image" src="https://github.com/user-attachments/assets/4837eeb0-a925-4689-9b4c-fff258bcc5b9" />
+
+   - `Standard`: "hot" storage used for data that you need to access quickly, immediately, and frequently.
+   - `Infrequent access`: "cool" storage used for data that you access infrequently, but that must be available immediately when needed.
+   - `Archive`: "cold" storage used for data seldom or rarely access, but that must be retained and preserved for long periods of time.
+
+5. Choose Files from your Computer (you can choose multiple files) and click `Next`
+
+   <img width="1035" height="367" alt="image" src="https://github.com/user-attachments/assets/a05936a7-c3d1-4476-bddf-36dc8ca03238" />
+
+   <img width="1882" height="90" alt="image" src="https://github.com/user-attachments/assets/6b30f338-dd20-4bd0-9b91-b06b72d7afe1" />
+
+6. Review your inputs and click `Upload objects`
+
+   <img width="1872" height="905" alt="image" src="https://github.com/user-attachments/assets/d8c4246d-30b5-4548-88e3-6ac9b510dbaf" />
+
+7. Once you see your files are done uploading click `Close`
+
+   <img width="1882" height="695" alt="image" src="https://github.com/user-attachments/assets/77ef4c5a-e5ea-4762-8c2f-ad9e6ca2e94d" />
+
+8. Now you will be able to see your uploads inside the bucket also you can notice the `prefix` is added before the object name
+
+   <img width="1558" height="745" alt="image" src="https://github.com/user-attachments/assets/0d09cb00-fc75-4fa3-a696-2866a1ca8ebd" />
+
+# Sharing Objects
+
+There are two ways to share objects:
+1. Change **Visibility** from `Private` to `Public` but enabling public visibility will let anonymous and unauthenticated users access data stored in the bucket.
+2. Create **Pre-authenticated requests** (PAR)
+
+To enable public visibility head over to **bucket details** page from there click on `Actions` dropdown then click on `Edit visibility` and select `Public` and click `Update`.
+
+## Creating pre-authenticated request
+
+1. **Navigation**
+
+   From bucket details page switch to **Management** section
+
+   <img width="1517" height="676" alt="image" src="https://github.com/user-attachments/assets/b4049832-6546-4f58-aa22-510a21a4f1b4" />
+
+2. Click `Create pre-authenticated request`
+
+   <img width="617" height="222" alt="image" src="https://github.com/user-attachments/assets/a006a613-8611-43b2-9c5c-c6294db2c18d" />
+
+3. On **Create pre-authenticated request** page fill the _Name_
+
+   <img width="1038" height="188" alt="image" src="https://github.com/user-attachments/assets/da4e3e3e-69dd-474e-b237-51cc48e361dd" />
+
+4. Select **Pre-authenticated request target** if you select `Object` it will ask you to provide the particular object name 
+
+   <img width="1572" height="288" alt="image" src="https://github.com/user-attachments/assets/345d225b-9845-470e-b524-e5965058fd51" />
+
+5. Select _Access type_ and _Expiration_
+
+   <img width="1028" height="257" alt="image" src="https://github.com/user-attachments/assets/12e9afd8-e328-43f7-ad29-cfe537013194" />
+
+6. Click `Create pre-authenticated request`
+
+   <img width="532" height="83" alt="image" src="https://github.com/user-attachments/assets/b6c970a5-c0e6-45f1-a64c-9b043f84a6fe" />
+
+7. **Pre-authenticated request details** page will now show up from there copy **Pre-authenticated request URL** for your records. It will not be shown again and click `Close`
+
+   <img width="1481" height="882" alt="image" src="https://github.com/user-attachments/assets/c6346d74-9511-41dd-925c-75b36fa1998e" />
+
+8. Now you can paste that URL in browser and it will open that object
+
+   <img width="1643" height="1072" alt="image" src="https://github.com/user-attachments/assets/50792119-87c4-4260-b2d2-a72a11cb324e" />
+
+# Creating Lifecycle Policy Rules
+
+1. **Navigation**
+
+   From bucket details page switch to **Policies** section
+
+   <img width="1493" height="688" alt="image" src="https://github.com/user-attachments/assets/caf4b703-c235-41a6-99d8-bef9e3d3d809" />
+
+2. Click `Create rule`
+
+   <img width="572" height="240" alt="image" src="https://github.com/user-attachments/assets/4d0f6bab-3204-43ef-bd8d-de5b159aa9c3" />
+
+3. On the **Create lifecycle rule** page scroll down if you get an alert saying "Are you missing IAM policy statements in your tenancy?" then click `Try to add statements` or `Copy statements to clipboard` and manually add it. For me it was throwing **ERROR** so I manually added it by modifying the policy statement and selected `root compartment`
+
+   ```
+   Allow service objectstorage-us-ashburn-1 to manage object-family in tenancy
+   ```
+
+   <img width="1012" height="416" alt="image" src="https://github.com/user-attachments/assets/2d2ea030-904a-4581-8da2-9c2833da8a4b" />
+
+   <img width="1866" height="883" alt="image" src="https://github.com/user-attachments/assets/15cf8ffd-b8b2-42d0-90d2-38760c48ee9e" />
+
+4. After you add IAM policy you will not get that alert to verify go back and try creating lifecycle rule again
+
+   <img width="1606" height="781" alt="image" src="https://github.com/user-attachments/assets/845ae7e3-7330-4b7a-a2d9-32ceab84bc91" />
+
+5. Type the _Name_ for rule
+
+   <img width="1017" height="185" alt="image" src="https://github.com/user-attachments/assets/1ed09398-e18b-4756-94d5-d88a2a7c81ab" />
+
+6. Select _Target_
+
+   <img width="1612" height="303" alt="image" src="https://github.com/user-attachments/assets/d8a886f8-5668-4a7c-8aed-817580d16c16" />
+
+7. Select _Lifecycle action_
+
+   <img width="1011" height="198" alt="image" src="https://github.com/user-attachments/assets/eca4f518-a6ce-4fc7-b578-1d2ecf4e6d8d" />
+
+8. Type _Number of days_ and click `Create rule`
+
+   <img width="1831" height="287" alt="image" src="https://github.com/user-attachments/assets/c7a7c097-90f2-4f2b-b28b-2be28a202831" />
+
+9. Later if you want to edit/disable/delete rule you can do it by clicking on `Actions`/three dot and then `Edit rule`
+
+   <img width="1451" height="270" alt="image" src="https://github.com/user-attachments/assets/1de67856-d501-4ab2-af69-ba7b3f9b0ca8" />
+
+# Creating Retention Rules
+
