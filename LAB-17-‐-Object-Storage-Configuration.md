@@ -176,7 +176,7 @@ To enable public visibility head over to **bucket details** page from there clic
 
    <img width="1493" height="688" alt="image" src="https://github.com/user-attachments/assets/caf4b703-c235-41a6-99d8-bef9e3d3d809" />
 
-2. Click `Create rule`
+2. Under Lifecycle policy rules click `Create rule`
 
    <img width="572" height="240" alt="image" src="https://github.com/user-attachments/assets/4d0f6bab-3204-43ef-bd8d-de5b159aa9c3" />
 
@@ -216,3 +216,43 @@ To enable public visibility head over to **bucket details** page from there clic
 
 # Creating Retention Rules
 
+If you have active retention rules, you can’t _update, overwrite, or delete objects and their metadata, or delete buckets_, until the retention duration expires, or the retention rule is deleted.
+
+Note: If bucket has versioning enabled (BucketVersioningEnabled) you cannot create retention rule. To suspend **Object versioning** head over to bucket details page and click on `Suspend`. If you need you can re-enable it from the same place.
+
+<img width="963" height="77" alt="image" src="https://github.com/user-attachments/assets/280a301c-40d8-48bf-aa50-1a9d23a3b3b5" />
+
+<img width="1608" height="731" alt="image" src="https://github.com/user-attachments/assets/67e44411-6447-49ac-9fdc-611bfc1b7cb7" />
+
+1. **Navigation**
+
+   From bucket details page switch to **Policies** section
+
+   <img width="1522" height="883" alt="image" src="https://github.com/user-attachments/assets/16ac7306-bcde-4ded-be06-463d0fcc0cf3" />
+
+2. Scroll down and under **Retention rules** click `Create rule`
+
+   <img width="511" height="275" alt="image" src="https://github.com/user-attachments/assets/598b2e9b-b4db-4634-a174-daa3bf9ef1db" />
+
+3. On the **Create retention rule** page type _Name_
+
+   <img width="1067" height="196" alt="image" src="https://github.com/user-attachments/assets/3a4ca46a-eb43-4b45-a5ec-f7c560f3cb30" />
+
+4. Select _Retention rule type_
+
+   <img width="1588" height="190" alt="image" src="https://github.com/user-attachments/assets/eb0176c0-a1e7-4535-95d8-a3b8c5e2d577" />
+
+   - **Time-bound**: Object modification is prevented for the retention duration you specify.
+   - **Indefinite**: Object modification is prevented until you delete the retention rule.
+
+5. If selected _Time-bound_ then specify _Retention duration_ (Days/Years)
+
+   <img width="1035" height="311" alt="image" src="https://github.com/user-attachments/assets/f73362c2-a667-4743-ac4b-df86a1d32761" />
+
+6. While enabling _retention rule lock_ be very carefull because when a rule is locked, only an increase in the retention duration is allowed and the rule can only be deleted by deleting the bucket. A bucket must be empty to be deleted. And to empty a bucket you will need to wait untill the retention period expires.
+
+   <img width="1017" height="128" alt="image" src="https://github.com/user-attachments/assets/67000653-ff3f-4826-9d26-c6f23067e28c" />
+
+7. Click `Create rule`
+
+   <img width="323" height="83" alt="image" src="https://github.com/user-attachments/assets/a81cee12-5992-49f3-8dd1-c58b6aedcfcf" />
