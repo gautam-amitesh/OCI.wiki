@@ -1,1 +1,2 @@
-**OCI Key Management Service (KMS)** is a cloud-based service that provides centralized management and control of encryption keys for data stored in OCI. **OCI Vault** is a core component of **KMS**. **KMS** stores and manages keys within vaults for secure access to cloud resources.
+**OCI Key Management Service (KMS)** is a cloud-based service that provides centralized management and control of encryption keys for data stored in OCI.
+**KMS** stores and manages keys within vaults for secure access to cloud resources which is a core component of **KMS**.
