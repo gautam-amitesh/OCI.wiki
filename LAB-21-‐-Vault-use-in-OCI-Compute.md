@@ -41,6 +41,28 @@ This is an exclusive feature of the _Virtual Private Vault_ which lets you sched
 
    <img width="985" height="117" alt="image" src="https://github.com/user-attachments/assets/71fde279-5b16-42cb-9d67-81a7ba8d2d0d" />
 
+## Deleting Vault
+
+There is not any direct way to delete vault but you can schedule deletion.
+
+1. On the vaults page click on the three dot `Actions` menu of the specific vault
+
+   <img width="1531" height="652" alt="image" src="https://github.com/user-attachments/assets/a2ce0cae-0166-4490-ba4b-8f8989d71f83" />
+
+2. Enter the `vault` name and select deletion `date` and `time` finally click `Delete Vault`
+
+   <img width="1446" height="872" alt="image" src="https://github.com/user-attachments/assets/8b3f7e4e-39a7-43bb-b8b1-d6c0856cee55" />
+
+   <img width="1497" height="107" alt="image" src="https://github.com/user-attachments/assets/08aaba8e-4289-4efa-8792-01da23884340" />
+
+   <img width="1492" height="98" alt="image" src="https://github.com/user-attachments/assets/7dc542c9-8401-4ea4-ac98-931cfd498fa1" />
+
+3. If you change your mind and you want to cancle deletion then you can do it under scheduled time, just click on three dot actions menu again and click `Cancel deletion`
+
+   <img width="1547" height="752" alt="image" src="https://github.com/user-attachments/assets/31531164-5b40-46f0-af9b-48d35523f55b" />
+
+   <img width="737" height="267" alt="image" src="https://github.com/user-attachments/assets/263ac825-a6fd-41bb-a5a2-0c9bbce6e7be" />
+
 ## Creating Master encryption key
 
 1. Navigate to the specific vault and go to **Master encryption keys** section and click `Create key`
