@@ -1,0 +1,1 @@
+In this **LAB** I am going to test the **ICMP** connection between two instances which are associated with the same _public subnet_. For that I will run **ICMP** `ping` command several times to test the **ICMP** connection between two servers in different test cases.
