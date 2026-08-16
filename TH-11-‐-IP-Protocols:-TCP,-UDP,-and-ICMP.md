@@ -32,8 +32,14 @@ Once that final Acknowledgment is received, the connection is fully terminated a
 
 # Internet Control Message Protocol (ICMP)
 
-**ICMP** is designated for **diagnostics and network management** Unlike **TCP** and **UDP**, **ICMP** does not transport application data (like web pages, files, or video). Instead, it is used by routers, gateways, and operating system to test connectivity, report routing failures, and announce when a destination is unreachable.
+**ICMP** is designated for **diagnostics and network management** Unlike **TCP** and **UDP**, **ICMP** does not transport application data (like web pages, files, or video). Instead, it is used by routers, gateways, and operating system to test connectivity, report routing failures, and announce when a destination is unreachable. When we hit enter on the `ping` command here is how it works:
 
-- `PING`: check if a server online and responding.
-- network router sends a "Destination Unreachable" error when a server is down.
+1. **ICMP Type 8 (Echo Request):** The Instance A generates the Type 8 Question. The firewall at Instance A's VNIC looks at the Stateful Egress rule, it sees ICMP is allowed, and lets the packet out.
 
+2. **The Memory is Created:** Because the rule is Stateful, the firewall note down on its memory that Instance A just asked Instance B a question and Instance A is expecting an answer.
+
+3. **ICMP Type 0 (Echo Reply) is Generated:** When the packet reaches Instance B then its OS automatically generates the Type 0 Answer which means there is no need to running `ping` on Instance B.
+
+4. **The Automatic Return:** The Type 0 Answer travels back and arives at the VNIC of Instance A.
+
+5. **The Magic Happens here:** You did not write an ingress rule allowing Type 0 Answers to enter Instance A. Because Stateful firewall looks at its memory and it sees that Instance A initiated this specific conversation milliseconds ago and it opens the VNIC dynamically and lets the answer in.
