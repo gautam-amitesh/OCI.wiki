@@ -21,9 +21,9 @@ By default OCI's network security operates on a strict **default deny** model, w
 
 2. **Statefulness**
 
-   - **Stateful (Default)**: The virtual firewall uses connection tracking. We need to write one rule (ingress/egress) and due to the connection tracking OCI automatically allows the return traffic.
+   - **Stateful (Default)**: The virtual firewall uses connection tracking and due to the connection tracking OCI automatically allows the return traffic. 
 
-   - **Stateless**: The virtual firewall does not track connections. We need to write both rules (ingress & egress) because instances does not expect return traffic. Stateless rules process faster and are used for high-volume endpoints like Load Balancers to prevent exhausting connection-tracking memory.
+   - **Stateless**: The virtual firewall does not track connections because instances does not expect return traffic. Stateless rules process faster and are used for high-volume endpoints like Load Balancers to prevent exhausting connection-tracking memory.
 
 3. **Addressing**
 
