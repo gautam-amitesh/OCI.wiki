@@ -33,7 +33,7 @@ By default OCI's network security operates on a strict **default deny** model, w
 
 4. **Protocols and Ports**
 
-   - **IP Protocol**: It is the transport mechanism used for transmission of data between server and end-user. The most common protocols are **TCP (Transmission Contol Protocol)**, **UDP (User Datagram Protocol)**, and **ICMP (Internet Control Message Protocol)**.
+   - **IP Protocol**: It is the transport mechanism used for transmission of data between servers and between server and end-user. The most common protocols are **TCP (Transmission Contol Protocol)**, **UDP (User Datagram Protocol)**, and **ICMP (Internet Control Message Protocol)**.
 
    - **Destination Port Range**: The specific port of the server on which the traffic is trying to reach (e.g., `22` for `SSH`, and `443` for `HTTPS`)
 
