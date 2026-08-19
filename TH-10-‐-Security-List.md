@@ -9,7 +9,7 @@ By default OCI's network security operates on a strict **default deny** model, w
   - instances in different subnets in same VCN (private subnet & public subnet)
   - instances in different VCN
 
-**Security List** acts as a virtual firewall for an instance that controls incoming (ingress) and outgoing (egress) traffic for all VNICs within an associated subnet. We create security list on the subnet level due to which every instance associated with that subnet inherit that security list. We know that the instance is completely isolated from everything including the other instances in its own subnet unless a _Security List_ explicitly permits the traffic.
+**Security List** acts as a virtual firewall for an instance that controls incoming (ingress) and outgoing (egress) traffic for all VNICs within an associated subnet. We create security list on the subnet level, due to which every instance associated with that subnet inherit that security list. However, the actual packet filtering and enforcement happen at the individual VNIC level; hence, the instance is completely isolated from everything including other instances in its own subnet, unless a _Security List_ explicitly permits the traffic.
 
 ## Parameters of Security List
 
