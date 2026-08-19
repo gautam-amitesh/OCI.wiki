@@ -1,7 +1,7 @@
 In OCI we create **VCN** for instances, load balancers, and other resources to connect to each other and the internet. In a _VCN_ we create two subnets, **public subnet** & **private subnet**, which is for security and traffic management. We create private backend servers in private subnet which prevent it from exposing directly to the internet but we also can't access it directly because when we create an instance in a private subnet it only give us _private ip_ and to login to an instance we need _public ip_ and _private key_. In networking we have a concept of **Jump Server/Bastion server** which is a secure instance in which administrator login first, and then make a secondary connection to that private backend server. We create **Bastion server** in public subnet which provide us with _private ip_ & _public ip_ due to which we can successfully login.
 
 # Security List
-By default OCI's network security operates on a strict **default deny** model, which simply means we cannot send or receive traffic using a compute instance and this is true for local routing (instance to instance) as well as external routing (internet).
+By default OCI's network security operates on a strict **default deny** model, which simply means we cannot send or receive traffic using a compute instance and this is also true for local routing (instance to instance) as well as external routing (internet).
 
 - examples of local routing
 
