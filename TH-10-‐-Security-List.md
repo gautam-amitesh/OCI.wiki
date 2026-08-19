@@ -15,7 +15,7 @@ By default OCI's network security operates on a strict **default deny** model, w
 
 1. **Direction of traffic**
 
-   - **Ingress Rule**: This rule defines what external traffic is allower to enter the instances in the subnet.
+   - **Ingress Rule**: This rule defines what external traffic is allowed to enter the instances in the subnet.
 
    - **Egress Rule**: This rule defines what internal traffic is allowed to leave the instances in the subnet.
 
