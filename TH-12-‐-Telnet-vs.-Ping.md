@@ -8,6 +8,4 @@
 
 ## Conclusion
 
-In real life for proper network diagnosis the best approach is to use both. First we check basic connectivity using `ping`, if it fails that means the target host is either down, disconnected, or the firewall is blocking ICMP traffic. Then we check service availability using `telnet`, even if the host responds to ping, an application running on a specific port might be not be able to communicate so by running `telnet` command `telnet targetAddress port` we can verify for specific port.
-
 In real-life network diagnosis, the best approach is to use both tools. First, check basic connectivity using `ping`. If it fails, the target host is either **down, disconnected, or the firewall is blocking ICMP traffic**. If it responds to `ping`, the next step is to check service availability using `telnet`. Even when a host responds to `ping`, an application running on a specific port may still be unable to communicate. By running the command `telnet targetAddress port`, you can verify whether the application service itself is listening and accepting TCP handshakes.
