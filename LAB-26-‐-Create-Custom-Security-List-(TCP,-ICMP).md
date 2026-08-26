@@ -84,7 +84,7 @@ Navigate there from where we added the security list to our public subnet, click
 
 ## Terminate Security List
 
-Navigate there from where we created the security list in our tenancy, click on three dot `Actions` menu of the particular security list (can't terminate default), and click on `Terminate`. Confirm by clicking `Terminate` when prompted again
+Although it is not recommended but in case if we need to terminate a custom SL, navigate there from where we created the security list in our tenancy, click on three dot `Actions` menu of the particular security list (can't terminate default), and click on `Terminate`. Confirm by clicking `Terminate` when prompted again
 
 <img width="1919" height="625" alt="image" src="https://github.com/user-attachments/assets/99104a9e-32fd-44fd-9ad9-772384c1b7a2" />
 
