@@ -40,3 +40,22 @@ For allowing basic connectivity between `amazon_server` and `bastion_server-01` 
 
 <img width="1680" height="883" alt="image" src="https://github.com/user-attachments/assets/2761eee5-9d95-4073-b0ba-41ae287d5e79" />
 
+# Check Basic Connectivity
+
+To check basic connectivity between `bastion_server-01` and `amazon_server`, I need to run the `ping` command in the terminal of either instance. I prefer running the `ping` command inside the terminal of `bastion_server-01` because it is comparatively easier. Let’s log in to `bastion_server-01` using PuTTY and run `ping 10.0.1.52`, where `10.0.1.52` is the private IP of `amazon_server`.
+
+<img width="717" height="403" alt="image" src="https://github.com/user-attachments/assets/0d5a1b73-77d6-4b88-bb3c-5d012578dc07" />
+
+When I run the `ping` command, it shows that packet exchange is successfully taking place between the two instances.
+
+# Check TCP Connection on Port 22
+
+First, I need to install the `telnet` package on `bastion_server-01` using my OS’s package manager, `dnf`. I am running Oracle Linux version `9`; for versions `8` and `9`, it is recommended to use the new package manager `dnf`. However, if you are on older versions such as `5`, `6`, or `7`, you will need to use the legacy package manager `yum`. To proceed, switch to the `root` user using `sudo su - root` and then run `dnf install telnet -y`
+
+<img width="1899" height="940" alt="image" src="https://github.com/user-attachments/assets/339c1f58-b17c-4de1-a9d1-591b704d51f9" />
+
+Now I will run `telnet 10.0.1.52 22` to test `TCP` connectivity on `Port 22` of `amazon_server`, which will verify whether I will be able to log in to `amazon_server`.
+
+<img width="601" height="150" alt="image" src="https://github.com/user-attachments/assets/a71882c6-1e97-43b0-b522-655ff202d1f2" />
+
+We can see the result which says `Connected to 10.0.1.52` which means the connection is successful. To exit `telnet` click and hold `Ctrl` + `c`.
