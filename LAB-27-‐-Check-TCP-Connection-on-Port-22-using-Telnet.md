@@ -56,6 +56,8 @@ First, I need to install the `telnet` package on `bastion_server-01` using my OS
 
 Now I will run `telnet 10.0.1.52 22` to test `TCP` connectivity on `Port 22` of `amazon_server`, which will verify whether I will be able to log in to `amazon_server`.
 
-<img width="601" height="150" alt="image" src="https://github.com/user-attachments/assets/a71882c6-1e97-43b0-b522-655ff202d1f2" />
+<img width="528" height="166" alt="image" src="https://github.com/user-attachments/assets/b92e6fcc-8720-42e9-8f06-27480a5f276e" />
 
-We can see the result which says `Connected to 10.0.1.52` which means the connection is successful. To exit `telnet` click and hold `Ctrl` + `c`.
+We can see the result which says `Connected to 10.0.1.52` which means the connection is successful. To exit a `telnet` session press and hold the `Ctrl` key, then press the `]` key. This will break our active connection and bring us to the `telnet>` prompt, type `quit` and press `Enter`.
+
+<img width="556" height="207" alt="image" src="https://github.com/user-attachments/assets/498b90b3-8ca5-4394-9d3e-e5d389bf8316" />
