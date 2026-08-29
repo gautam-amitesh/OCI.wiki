@@ -50,7 +50,7 @@ When I run the `ping` command, it shows that packet exchange is successfully tak
 
 # Check TCP Connection on Port 22
 
-First, I need to install the `telnet` package on `bastion_server-01` using my OS’s package manager, `dnf`. I am running Oracle Linux version `9`; for versions `8` and `9`, it is recommended to use the new package manager `dnf`. However, if you are on older versions such as `5`, `6`, or `7`, you will need to use the legacy package manager `yum`. To proceed, switch to the `root` user using `sudo su - root` and then run `dnf install telnet -y`
+First, I need to install the `telnet` package on `bastion_server-01` using my OS’s package manager, `dnf`. I am running Oracle Linux version `9`; for versions `8` and `9`, it is recommended to use the new package manager `dnf`. However, if you are on older versions such as `5`, `6`, or `7`, you will need to use the legacy package manager `yum`. To proceed, switch to the `root` user using `sudo su - root` and then run `dnf install telnet -y` or you can provide root privilege to a single command only by running `sudo dnf install telnet -y`.
 
 <img width="1899" height="940" alt="image" src="https://github.com/user-attachments/assets/339c1f58-b17c-4de1-a9d1-591b704d51f9" />
 
