@@ -26,7 +26,7 @@ Before trying to login first I need to check the **Security List for Private Sub
 
 <img width="1679" height="572" alt="image" src="https://github.com/user-attachments/assets/7ef22b9f-bd9f-461d-9e4b-eb986b043db6" />
 
-In OCI, I have allowed incoming `SSH` remote login requests sent using the `TCP` protocol on `Port 22` of `amazon_server` from `bastion_server-01`.
+In OCI, I have allowed incoming `SSH` remote login requests sent using the `TCP` protocol on `Port 22` of `amazon_server` from `bastion_server-01`. We can also check using `telnet 10.0.1.52 22`.
 
 # Step 3 - Run Log In Command
 
