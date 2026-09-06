@@ -1,4 +1,4 @@
-Earlier I created VCN using **VCN Wizard** which setup networking in OCI with default settings which includes **VCN, Subnets, Security Lists, Route Table,** and **Gateway**. Now I want to create network manually, I prefer to clean start after terminating current network setup which is only possible if all child resources and VNIC dependencies attached to it are detached or destroyed.
+Earlier, I created a VCN using the **VCN Wizard**, which set up networking in OCI with default settings. These settings included a **VCN, Subnets, Security Lists, Route Table,** and **Gateway**. Now, I want to create the network manually. I prefer a clean start after terminating the current network setup, which is only possible if all **child resources** and **VNIC dependencies** attached to it are detached or destroyed.
 
 # VCN Deletion
 
@@ -214,19 +214,15 @@ Earlier I created VCN using **VCN Wizard** which setup networking in OCI with de
 
 # Gateway
 
-**Gateway** is a **intermediary network node** that connects two **distinct networks** operating on different protocols or subnets by acting as the entry and exit door for traffic between them. In OCI it is created at the VCN level but it sits on the boundary of VCN not inside the VCN or subnet. Think of a gateway like an advanced post office which is having a IP Address that can open envelop (packet) and read where it's trying to go, inspects it, rewrites information if needed, and decides where to send it next.
+**Gateway** is an **intermediary network node** that connects two **distinct networks** operating on different protocols or subnets by acting as the entry and exit point for traffic between them. In OCI, it is created at the VCN level, but it sits on the boundary of the VCN, not inside the VCN or subnet. Think of a gateway as an advanced post office with an IP address that can open an envelope (packet), read where it is trying to go, inspect it, rewrite information if needed, and decide where to send it next.
 
-**Node** is any active physical or virtual device having distinct network address which is connected to a network that can generate, receive, store, or transmit data.
+**Node** is any active physical or virtual device with a distinct network address that is connected to a network and can generate, receive, store, or transmit data. There are two type of **Node**, First one is **Endpoint (Host Nodes)** like, _Laptops, Smartphones, Printers,_ and _Database Servers_. Second one is **Intermediary Nodes** like, _Routers_ and _Gateways_ that handle data forwarding.
 
-**Endpoint (Host Nodes)**: _Laptops, Smartphones, Printers,_ and _Database Servers_
-
-**Intermediary Nodes**: _Routers_ and _Gateways_ that handle data forwarding
-
-**Distinct Networks**: are independent communication domains that cannot exhange data directly at the local link level without an intermidiary translation.
+**Distinct Networks** are independent communication domains that cannot exchange data directly at the local link level without intermediary translation.
 
 ## Create Internet Gateway
 
-**Internet Gateway**: As the name suggests this is a door of a VCN which lets instance communicate with the internet.
+**Internet Gateway**: As the name suggests, this is the door of a VCN which allows instances to communicate with the internet.
 
 1. **Navigation**
 
@@ -246,9 +242,9 @@ Earlier I created VCN using **VCN Wizard** which setup networking in OCI with de
 
 # Routing
 
-**Route** is a single instructional path (one simple rule or direction) that tells a device how to reach a specific destination network. A **Route Table** is the in-memory (device's volatile memory) database where all these individual route instructions live. In OCI Route Table is created inside the VCN as a resource, but enforced by associating them with subnets (or individual VNIC/gateways).
+**Route** is a single instructional path (one simple rule or direction) that tells a device how to reach a specific destination network. A **Route Table** is the in-memory (device's volatile memory) database where all these individual route instructions live. In OCI, a Route Table is created inside the VCN as a resource, but it is enforced by associating it with subnets (or individual VNIC/gateways).
 
-The **Gateway** is the VCN's exterior door and the **Route Table** is the subnet-level directory which tell packets whether they are allowed to take that route leading to that door.
+The **Gateway** is the VCN's exterior door and the **Route Table** is the subnet-level directory that tells packets whether they are allowed to take the route leading to that door.
 
 ## Working
 
