@@ -130,7 +130,7 @@ Earlier, I created a VCN using the **VCN Wizard**, which set up networking in OC
 
    <img width="944" height="242" alt="image" src="https://github.com/user-attachments/assets/6176abf1-73fc-42ac-95d1-df8165a2493e" />
 
-4. **I prefer to add rules while creating SL so click** `Another Ingress Rule` **for ingress rule and click** `Another Egress Rule` **for egress rule and add as many rules you need**
+4. **I prefer to add rules while creating SL so click** `Another Ingress Rule` **for ingress rule and click** `Another Egress Rule` **for egress rule and add as many rules you need, I am allowing outgoing connection using all protocol to** `0.0.0.0/0` **for installing telnet but after installation I will remove this egress rule and only** `tcp` **protocol will be left allowed**.
 
    <img width="1243" height="266" alt="image" src="https://github.com/user-attachments/assets/990404d4-cbf9-4cbc-a702-811c99cf696b" />
 
