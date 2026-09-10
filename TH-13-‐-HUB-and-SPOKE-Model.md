@@ -1,5 +1,15 @@
 Earlier, I used to practice a somewhat insecure architecture, where I placed my `bastion_server` in the **Public Subnet** and the `amazon_server` in the **Private Subnet**, both within a single **Virtual Cloud Network (VCN)**. To improve this architecture, I need to adopt the **HUB & SPOKE Model**. According to this model, the `bastion_server` should reside in the **HUB VCN**, while the `amazon_server` should be moved to the **Private Subnet** of a distinct **VCN**, referred to as the **SPOKE VCN**. This architecture enhances security by adding an extra layer of protection, as both servers are separated into completely distinct networks **(VCNs)**. We can better understand this architecture in the below diagram which I created using _**[draw.io](https://app.diagrams.net/)**_.
 
+***
+
 <img width="1434" height="881" alt="image" src="https://github.com/user-attachments/assets/5afa4d0c-9481-4048-bbf3-cb44f5bf9088" />
 
-By default an incoming traffic didn't require **Route Table** to reach the server but we can configure it to do so if we need to intercept, redirect, or inspect incoming traffic before it hits the workload.
+***
+
+When we send an **SSH** remote login request from our `local computer` to the `bastion_server` using the **TCP** protocol, it first goes to the **Internet Gateway**, which directly routes it to the virtual firewall **(Security Lists)**. If the request is allowed, only then are we able to log in.
+
+If the `bastion_server` needs to connect to the internet, the request is first checked by the **Security Lists**. If permitted, the **Route Table** then routes it to the **Internet Gateway**.
+
+When we send an **SSH** remote login request from the `bastion_server` to the `amazon_server` using the **TCP** protocol, it first goes to the **Security Lists**. If outbound traffic is allowed, it proceeds to the **Route Table**, which routes it to the **Dynamic Routing Gateway (DRG)**. The **DRG** forwards the request to its destination—in this case, the `amazon_server`. The request then reaches the **Security Lists** of the `amazon_server`, and if it is allowed to enter, we can successfully log in.
+
+Note: By default, incoming traffic does not require the Route Table to reach the server. However, we can configure it to do so if we need to intercept, redirect, or inspect incoming traffic before it reaches the workload.
