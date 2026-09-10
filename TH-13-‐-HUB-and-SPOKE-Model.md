@@ -1,0 +1,5 @@
+Earlier, I used to practice a somewhat insecure architecture, where I placed my `bastion_server` in the **Public Subnet** and the `amazon_server` in the **Private Subnet**, both within a single **Virtual Cloud Network (VCN)**. To improve this architecture, I need to adopt the **HUB & SPOKE Model**. According to this model, the `bastion_server` should reside in the **HUB VCN**, while the `amazon_server` should be moved to the **Private Subnet** of a distinct **VCN**, referred to as the **SPOKE VCN**. This architecture enhances security by adding an extra layer of protection, as both servers are separated into completely distinct networks **(VCNs)**. We can better understand this architecture in the below diagram which I created using _**[draw.io](https://app.diagrams.net/)**_.
+
+<img width="1434" height="881" alt="image" src="https://github.com/user-attachments/assets/5afa4d0c-9481-4048-bbf3-cb44f5bf9088" />
+
+By default an incoming traffic didn't require **Route Table** to reach the server but we can configure it to do so if we need to intercept, redirect, or inspect incoming traffic before it hits the workload.
