@@ -322,4 +322,4 @@ The **Gateway** is the VCN's exterior door and the **Route Table** is the subnet
 
 # Working
 
-<img width="1433" height="882" alt="image" src="https://github.com/user-attachments/assets/611a5e4d-34bf-4308-ba7b-b16d47c2d96a" />
+<img width="1434" height="881" alt="image" src="https://github.com/user-attachments/assets/c73cf028-8bad-46da-98a5-9021cbe76aae" />
