@@ -319,3 +319,7 @@ The **Gateway** is the VCN's exterior door and the **Route Table** is the subnet
 4. **Let's create private key and try to log in** `amazon_server` **from** `bastion_server`
 
    <img width="811" height="696" alt="image" src="https://github.com/user-attachments/assets/356e84ce-f812-4c41-acb5-31e54eab279a" />
+
+# Working
+
+<img width="1433" height="882" alt="image" src="https://github.com/user-attachments/assets/611a5e4d-34bf-4308-ba7b-b16d47c2d96a" />
