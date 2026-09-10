@@ -2,7 +2,7 @@ Earlier, I used to practice a somewhat insecure architecture, where I placed my 
 
 ***
 
-<img width="1434" height="881" alt="image" src="https://github.com/user-attachments/assets/5afa4d0c-9481-4048-bbf3-cb44f5bf9088" />
+<img width="1433" height="881" alt="image" src="https://github.com/user-attachments/assets/e02dccf0-d086-4941-b0cd-5c93279ed42e" />
 
 ***
 
