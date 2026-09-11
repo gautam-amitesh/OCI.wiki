@@ -15,3 +15,5 @@ It is also shown that when we send an **SSH** remote login request from the `bas
 - **Dynamic Routing Gateway:** In OCI **DRG** is a software defined (virtual) router that provides a path for private network traffic between our **VCNs** and networks outside that VCN's region or tenancy. We create **VCN Attachments** where we attach **DRG** to our **VCNS** and then it dynamically routes the traffic by intercepting packets and asking where it want to go.
 
 - **Note:** By default, incoming traffic does not require the Route Table to reach the server. However, we can configure it to do so if we need to intercept, redirect, or inspect incoming traffic before it reaches the workload.
+
+[**LAB 30 ‐ Application of Hub & Spoke Model**](https://github.com/gautam-amitesh/OCI/wiki/LAB-30-%E2%80%90-Application-of-Hub-&-Spoke-Model-(SL,-RT,-DRG,-and-VCN-Attachment))
