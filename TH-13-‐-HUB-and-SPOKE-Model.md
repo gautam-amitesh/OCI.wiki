@@ -16,4 +16,4 @@ It is also shown that when we send an **SSH** remote login request from the `bas
 
 - **Note:** By default, incoming traffic does not require the Route Table to reach the server. However, we can configure it to do so if we need to intercept, redirect, or inspect incoming traffic before it reaches the workload.
 
-[**LAB 30 ‐ Application of Hub & Spoke Model**](https://github.com/gautam-amitesh/OCI/wiki/LAB-30-%E2%80%90-Application-of-Hub-&-Spoke-Model-(SL,-RT,-DRG,-and-VCN-Attachment))
+## [LAB 30 ‐ Application of Hub & Spoke Model](https://github.com/gautam-amitesh/OCI/wiki/LAB-30-%E2%80%90-Application-of-Hub-&-Spoke-Model-(SL,-RT,-DRG,-and-VCN-Attachment))
