@@ -12,7 +12,11 @@ In the above diagram we can also see, if the `bastion_server` needs to connect t
 
 It is also shown that when we send an **SSH** remote login request from the `bastion_server` to the `amazon_server` using the **TCP** protocol, it first goes to the **Security Lists**. If outbound traffic is allowed, it proceeds to the **Route Table**, which routes it to the **Dynamic Routing Gateway (DRG)**. The **DRG** dynamically forwards the request to its destination—in this case, the `amazon_server`. The request then reaches the **Security Lists** of the `amazon_server`, and if it is allowed to enter, we can successfully log in.
 
-- **Dynamic Routing Gateway:** In OCI **DRG** is a software defined (virtual) router that provides a path for private network traffic between our **VCNs** and networks outside that VCN's region or tenancy. We create **VCN Attachments** where we attach **DRG** to our **VCNS** and then it dynamically routes the traffic by intercepting packets and asking where it want to go.
+- **Dynamic Routing Gateway:** In OCI **DRG** is a software defined (virtual) router that provides a path for private network traffic between our **VCNs** and networks outside that VCN's region or tenancy. We create **VCN Attachments** where we attach **DRG** to our **VCNS** and then it dynamically routes the traffic by intercepting packets and asking where it want to go. We can create multiple DRGs, the default service limit is `5` to `50` depending on the environment (type of tenancy, subscription model, and infrastructure realm). We can check our account's exact **DRG** limit directly in the **OCI Console** under **Governance & Administration** > **Limits, Quotas, and Usage**. Generally it is a bad practice to create multiple DRGs.
+
+<img width="1909" height="613" alt="image" src="https://github.com/user-attachments/assets/ec552ccf-94e2-4bd0-965d-64b46efe37b1" />
+
+<img width="1919" height="854" alt="image" src="https://github.com/user-attachments/assets/9de8bea1-086b-48f9-874d-47a2311e66ef" />
 
 - **Note:** By default, incoming traffic does not require the Route Table to reach the server. However, we can configure it to do so if we need to intercept, redirect, or inspect incoming traffic before it reaches the workload.
 
