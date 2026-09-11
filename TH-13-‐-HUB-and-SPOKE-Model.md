@@ -6,10 +6,12 @@ Earlier, I used to practice a somewhat insecure architecture, where I placed my 
 
 ***
 
-When we send an **SSH** remote login request from our `local computer` to the `bastion_server` using the **TCP** protocol, it first goes to the **Internet Gateway**, which directly routes it to the virtual firewall **(Security Lists)**. If the request is allowed, only then are we able to log in.
+In the above diagram we can see, when we send an **SSH** remote login request from our `local computer` to the `bastion_server` using the **TCP** protocol, it first goes to the **Internet Gateway**, which directly routes it to the virtual firewall **(Security Lists)**. If the request is allowed, only then are we able to log in.
 
-If the `bastion_server` needs to connect to the internet, the request is first checked by the **Security Lists**. If permitted, the **Route Table** then routes it to the **Internet Gateway**.
+In the above diagram we can also see, if the `bastion_server` needs to connect to the internet, the request is first checked by the **Security Lists**. If permitted, the **Route Table** then routes it to the **Internet Gateway**.
 
-When we send an **SSH** remote login request from the `bastion_server` to the `amazon_server` using the **TCP** protocol, it first goes to the **Security Lists**. If outbound traffic is allowed, it proceeds to the **Route Table**, which routes it to the **Dynamic Routing Gateway (DRG)**. The **DRG** forwards the request to its destination—in this case, the `amazon_server`. The request then reaches the **Security Lists** of the `amazon_server`, and if it is allowed to enter, we can successfully log in.
+It is also shown that when we send an **SSH** remote login request from the `bastion_server` to the `amazon_server` using the **TCP** protocol, it first goes to the **Security Lists**. If outbound traffic is allowed, it proceeds to the **Route Table**, which routes it to the **Dynamic Routing Gateway (DRG)**. The **DRG** forwards the request to its destination—in this case, the `amazon_server`. The request then reaches the **Security Lists** of the `amazon_server`, and if it is allowed to enter, we can successfully log in.
 
-Note: By default, incoming traffic does not require the Route Table to reach the server. However, we can configure it to do so if we need to intercept, redirect, or inspect incoming traffic before it reaches the workload.
+- **Dynamic Routing Gateway:** In OCI **DRG** is a software defined (virtual) router that provides a path for private network traffic between our **VCNs** and networks outside that VCN's region or tenancy. We create **VCN Attachments** where we attach **DRG** to our **VCNS** and then it dynamically routes the traffic by intercepting packets and asking where it want to go.
+
+- **Note:** By default, incoming traffic does not require the Route Table to reach the server. However, we can configure it to do so if we need to intercept, redirect, or inspect incoming traffic before it reaches the workload.
