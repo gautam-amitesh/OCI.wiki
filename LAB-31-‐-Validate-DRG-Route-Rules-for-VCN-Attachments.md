@@ -1,0 +1,1 @@
+When we create **DRG** by default **OCI** provides two route tables 
