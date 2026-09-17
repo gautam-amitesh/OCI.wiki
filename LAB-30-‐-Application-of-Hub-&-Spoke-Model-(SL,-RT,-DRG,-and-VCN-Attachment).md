@@ -86,9 +86,9 @@ I already have a **Hub VCN** named `hub_vcn-manual so I only need to create a **
 
    <img width="1638" height="632" alt="image" src="https://github.com/user-attachments/assets/13df1177-4ee4-452b-900a-0308481211e1" />
 
-   <img width="1312" height="718" alt="image" src="https://github.com/user-attachments/assets/1d1dab5b-199f-4155-bbe1-e09da97ef777" />
+   <img width="1518" height="857" alt="image" src="https://github.com/user-attachments/assets/0b6e3358-99f3-45f2-8956-83cf27eeca8e" />
 
-   <img width="1852" height="847" alt="image" src="https://github.com/user-attachments/assets/bca1ecdf-26e9-4c67-80e5-97cf58997b96" />
+   <img width="1902" height="898" alt="image" src="https://github.com/user-attachments/assets/f92bb6e1-a0e2-4c84-a065-61b27daca347" />
 
    <img width="1589" height="651" alt="image" src="https://github.com/user-attachments/assets/9d1606bb-6a94-4ff9-b603-a9f1ce68159e" />
 
