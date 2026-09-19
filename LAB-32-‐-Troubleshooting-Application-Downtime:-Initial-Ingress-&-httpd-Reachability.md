@@ -4,4 +4,4 @@ When a user sends a request (**TCP packet**), it goes through several checks bef
 
 <img width="1090" height="141" alt="image" src="https://github.com/user-attachments/assets/31f3770b-3a5e-445e-a0f9-1b6235181ea5" />
 
-We follow the standard **outside-in** troubleshooting methodology, starting from the **Client/Hub Ingress Connectivity** then **Private Subnet's Security List** then **App Server's OS Firewall** then **httpd ** then **Backen App**.
+We follow the standard **outside-in** troubleshooting methodology, starting from the **Client/Hub Ingress Connectivity** then **Private Subnet's Security List** then **App Server's OS Firewall** then **httpd** then **Backen App**.
