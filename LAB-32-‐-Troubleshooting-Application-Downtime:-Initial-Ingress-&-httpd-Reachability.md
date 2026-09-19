@@ -22,13 +22,9 @@ For testing this, there are some prerequisites listed below:
 
    <img width="1906" height="991" alt="image" src="https://github.com/user-attachments/assets/5c5880f2-3b30-413f-8d83-24a7d1c8d648" />
 
-***
-
    <img width="1907" height="986" alt="image" src="https://github.com/user-attachments/assets/73ad7d3f-ded0-4aaf-82ef-b50072f96625" />
 
    When installing the `httpd` package on the **App Server**, we will temporarily need internet access. Therefore, we will create an additional security rule allowing internet traffic through the **NAT Gateway**, and once the installation is complete, we will remove it.
-
-***
 
    <img width="1914" height="613" alt="image" src="https://github.com/user-attachments/assets/d7742dc2-ea25-49d7-968f-dbb1de92a3f4" />
 
