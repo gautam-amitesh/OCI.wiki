@@ -2,9 +2,13 @@ When a user reports that “**the application is down**,” it means the user se
 
 When a user sends a request (**TCP packet**), it goes through several checks before it finally reaches the **backend application** (Node/Python/Java). The user’s complaint does not reveal where in the chain the failure occurred; it only indicates that the client was unable to complete the request.
 
-<img width="1090" height="141" alt="image" src="https://github.com/user-attachments/assets/31f3770b-3a5e-445e-a0f9-1b6235181ea5" />
+***
 
-We follow the standard **outside-in** troubleshooting methodology, starting from **Client/Hub Connectivity**, then moving to the **Private Subnet’s Security List**, followed by the **App Server’s OS Firewall**, then **httpd**, and finally the **Backend Application**.
+<img width="1209" height="141" alt="image" src="https://github.com/user-attachments/assets/b29a7d35-6d15-43ab-9aa2-8375d243467c" />
+
+***
+
+We follow the standard **outside-in** troubleshooting methodology, starting with **Client/Hub Ingress Connectivity**. If that fails, we then move to the **Private Subnet’s Security List and Routing**, followed by the **App Server’s OS Firewall**, then **Verify httpd Running & Listening Status**, and finally the **Backend Application**.
 
 For testing this, there are some prerequisites listed below:
 
@@ -42,6 +46,8 @@ For testing this, there are some prerequisites listed below:
 
    <img width="1920" height="315" alt="image" src="https://github.com/user-attachments/assets/0d1cb96a-82d3-4105-a7e9-f3ae6a339914" />
 
+   <img width="1919" height="564" alt="image" src="https://github.com/user-attachments/assets/c9f83177-f519-4e56-9c59-2c001c6d0b5f" />
+
    <img width="1920" height="556" alt="image" src="https://github.com/user-attachments/assets/7fe827c7-9d8f-48d7-9ab1-c4e09fca7f01" />
 
    Now before installing `httpd` we will update our SL
@@ -59,3 +65,11 @@ For testing this, there are some prerequisites listed below:
    <img width="600" height="221" alt="image" src="https://github.com/user-attachments/assets/9376e3ab-7726-4908-8d12-d74a7eb21f26" />
 
    <img width="1904" height="984" alt="image" src="https://github.com/user-attachments/assets/aad85704-9513-4bcf-80d9-821521d70deb" />
+
+# Testing
+
+1. **First we will test connection on Port `80` of `app_server` from `bastion_server` using `telnet`**
+
+   <img width="1919" height="94" alt="image" src="https://github.com/user-attachments/assets/52901669-71f9-491b-8c68-cb6398b840a5" />
+
+   A connection hang or `Connection timed out` indicates traffic is being dropped at the private subnet routing or Security List layer but the error we got says `telnet: connect to address 10.1.0.26: No route to host` which means our Security List is all good to go but the OS Firewall of `app_server` is blocking the connection.
