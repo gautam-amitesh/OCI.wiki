@@ -4,4 +4,58 @@ When a user sends a request (**TCP packet**), it goes through several checks bef
 
 <img width="1090" height="141" alt="image" src="https://github.com/user-attachments/assets/31f3770b-3a5e-445e-a0f9-1b6235181ea5" />
 
-We follow the standard **outside-in** troubleshooting methodology, starting from the **Client/Hub Ingress Connectivity** then **Private Subnet's Security List** then **App Server's OS Firewall** then **httpd** then **Backen App**.
+We follow the standard **outside-in** troubleshooting methodology, starting from **Client/Hub Connectivity**, then moving to the **Private Subnet’s Security List**, followed by the **App Server’s OS Firewall**, then **httpd**, and finally the **Backend Application**.
+
+For testing this, there are some prerequisites listed below:
+
+1. **Networking setup(HUB VCN & Public Subnet, SPOKE VCN & Private Subnet, Security Lists, Route Table, Internet Gateway(Hub), Dynamic Routing Gateway, VCN attachments, and NAT Gateway(Spoke))**
+
+   <img width="1919" height="450" alt="image" src="https://github.com/user-attachments/assets/ed2ff77e-0ba4-4000-86db-73b4a76cd215" />
+
+   <img width="1919" height="524" alt="image" src="https://github.com/user-attachments/assets/8b7b552e-a87c-482c-ac95-7acbea7dd2e1" />
+
+   <img width="1919" height="524" alt="image" src="https://github.com/user-attachments/assets/5e5ffd0e-2e5c-439a-ad1a-6dea36f74de9" />
+
+   <img width="1906" height="991" alt="image" src="https://github.com/user-attachments/assets/5c5880f2-3b30-413f-8d83-24a7d1c8d648" />
+
+   <img width="1907" height="986" alt="image" src="https://github.com/user-attachments/assets/73ad7d3f-ded0-4aaf-82ef-b50072f96625" />
+
+   When installing `httpd` package in **App Server** we will need internet temporarily hence we will create one additional security rule allowing internet through NAT and once installation is complete we will remove it.
+
+   <img width="1914" height="613" alt="image" src="https://github.com/user-attachments/assets/d7742dc2-ea25-49d7-968f-dbb1de92a3f4" />
+
+   <img width="1919" height="964" alt="image" src="https://github.com/user-attachments/assets/e31edb72-9991-4f6f-92be-9331157befdc" />
+
+   <img width="1919" height="634" alt="image" src="https://github.com/user-attachments/assets/e9afe0c7-19dc-4983-bcba-e627011dbb04" />
+
+   <img width="1919" height="959" alt="image" src="https://github.com/user-attachments/assets/f173d46b-a283-4a5a-9cb4-1fda2483242b" />
+
+   <img width="1903" height="463" alt="image" src="https://github.com/user-attachments/assets/b13037af-c764-45ef-a783-1557bd0b1db0" />
+
+   <img width="1905" height="678" alt="image" src="https://github.com/user-attachments/assets/fd38a2a5-15fb-4c7a-8369-fd98d53f12ba" />
+
+   <img width="1901" height="528" alt="image" src="https://github.com/user-attachments/assets/fc0dcc54-a742-46ea-be9d-8c655bfd29d3" />
+
+2. **Bastion & Application Server setup**
+
+   <img width="1919" height="502" alt="image" src="https://github.com/user-attachments/assets/c8a9df59-f171-42c2-8ad1-ad6abc615446" />
+
+   <img width="1920" height="315" alt="image" src="https://github.com/user-attachments/assets/0d1cb96a-82d3-4105-a7e9-f3ae6a339914" />
+
+   <img width="1920" height="556" alt="image" src="https://github.com/user-attachments/assets/7fe827c7-9d8f-48d7-9ab1-c4e09fca7f01" />
+
+   Now before installing `httpd` we will update our SL
+
+   <img width="1317" height="432" alt="image" src="https://github.com/user-attachments/assets/f5f15b1c-3587-4846-8de3-117e63b4eee6" />
+
+   <img width="1907" height="989" alt="image" src="https://github.com/user-attachments/assets/fc888eb0-bc09-4d77-93ac-efcf4d7e29b0" />
+
+   <img width="1919" height="710" alt="image" src="https://github.com/user-attachments/assets/493c807f-5564-4a48-b9b6-d2c7f20b3ac9" />
+
+   <img width="1919" height="965" alt="image" src="https://github.com/user-attachments/assets/16bef82f-dbe2-4b93-a95d-b430017a5055" />
+
+   Our `httpd` installation is complete which we have verified using `httpd -v` so now we can revert back to our previous security rules.
+
+   <img width="600" height="221" alt="image" src="https://github.com/user-attachments/assets/9376e3ab-7726-4908-8d12-d74a7eb21f26" />
+
+   <img width="1904" height="984" alt="image" src="https://github.com/user-attachments/assets/aad85704-9513-4bcf-80d9-821521d70deb" />
