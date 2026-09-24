@@ -1,1 +1,1 @@
-.
+**Network Address Translation (NAT)** Gateway
