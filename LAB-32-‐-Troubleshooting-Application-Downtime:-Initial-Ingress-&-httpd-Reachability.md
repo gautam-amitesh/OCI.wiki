@@ -12,7 +12,7 @@ We follow the standard **outside-in** troubleshooting methodology, starting with
 
 For testing this, there are some prerequisites listed below:
 
-1. **Networking setup includes HUB VCN & Public Subnet, SPOKE VCN & Private Subnet, Security Lists, Route Table, Internet Gateway (Hub), Dynamic Routing Gateway, VCN Attachments, and NAT Gateway (Spoke).**
+1. **Networking setup includes HUB VCN & Public Subnet, SPOKE VCN & Private Subnet, Security Lists, Route Table, Internet Gateway (Hub), Dynamic Routing Gateway, VCN Attachments, and [NAT Gateway (Spoke)](https://github.com/gautam-amitesh/OCI/wiki/LAB-%E2%80%90-33-NAT-Gateway:-Enabling-Outbound%E2%80%90Initiated-Internet-Access-for-Private-Subnets).**
 
    <img width="1919" height="450" alt="image" src="https://github.com/user-attachments/assets/ed2ff77e-0ba4-4000-86db-73b4a76cd215" />
 
