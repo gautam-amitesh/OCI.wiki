@@ -126,7 +126,7 @@ Navigation menu > Billing & Cost Management > Cost Management > Cost and Usage R
 
 ***
 
-# FREE & PAID Services
+# FREE/PAID Services & Resources
 
 **Governance & IAM**:
 
