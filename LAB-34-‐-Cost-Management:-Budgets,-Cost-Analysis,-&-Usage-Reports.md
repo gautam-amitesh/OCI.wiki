@@ -47,6 +47,7 @@ In Oracle Cloud Infrastructure (OCI), **Cost Analysis** is an interactive and vi
 ```
 Navigation menu > Billing & Cost Management > Cost Management > Cost Analysis
 ```
+
 - **Start date (UTC)**
 
   <img width="1919" height="546" alt="image" src="https://github.com/user-attachments/assets/ca09c58d-00b6-4084-92a5-09ac0f229c00" />
@@ -122,3 +123,71 @@ Navigation menu > Billing & Cost Management > Cost Management > Cost and Usage R
 <img width="1919" height="632" alt="image" src="https://github.com/user-attachments/assets/5bae352a-1ec1-4e20-aa99-cea4e7a0b2d0" />
 
 <img width="1919" height="503" alt="image" src="https://github.com/user-attachments/assets/7991ea79-ebec-4238-82df-fc478ae7ce08" />
+
+***
+
+# FREE & PAID Services
+
+**Governance & IAM**:
+
+- **Compartments** - Free
+
+- **Identity Domains & Users/Groups** - Free/Default tiers (Except premium tiers)
+
+- **IAM Policies** - Free
+
+- **Tags** - Free
+
+**Core Networking (VCN)**:
+
+- **VCNs & Subnets** - Free
+
+- **Route Tables & Security Lists** - Free
+
+- **NSGs** - Free
+
+- **Internet Gateway** - Free (Outbount internet egress charges applies)
+
+- **NAT Gateway** - Free
+
+- **Service Gateway** - Free
+
+- **DRG** - Free
+
+- **Local and Remote Peering (LPG/RPC)** - Free (cross-region inter-tenancy/intra-tenancy traffic follows standard data transfer rates)
+
+**Compute**:
+
+- **VM Instances (AMD/Intel/ARM)** - Paid (stopped instances incur zero compute cost only attached boot volumes are charged)
+
+- **OS Licensing (Windows/Red Hat)** - Paid (Oracle Linux and Ubuntu Linux are free)
+
+**Storage**:
+
+- **Boot and Block Volumes** - Paid
+
+- **Block Volume Backups and Clones** - Paid
+
+- **Object Storage** - Paid (Always free allowance: 20GB)
+
+- **File Storage (FFS/NFS)** - Paid
+
+**Security & Secrets**:
+
+- **OCI Vault (Software Keys & Secrets)** - Free (Always free limit apply)
+
+- **OCI Vault (HSM-Protected Key)** - Paid
+
+- **OCI Bastion Service** - Free (SSH/Port-forwarding gateway into private subnets at no charge)
+
+**Traffic & Data transfer**:
+
+- **Inbound Traffic** - Free
+
+- **Intra-Region/Intra-VCN Traffic** - Free (same region)
+
+- **Internet Outbound** - 10TB/Month Free
+
+- **Inter-Region (cross-region) Egress** - Paid
+
+## Notes: Clean Orphaned Volumes and Unattached Public IPs to avoid unwanted charges.
