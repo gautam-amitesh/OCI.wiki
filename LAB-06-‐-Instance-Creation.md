@@ -81,7 +81,7 @@ Navigation menu > Compute > Instances
 
     <img width="1027" height="207" alt="image" src="https://github.com/user-attachments/assets/cae76c83-88ec-4899-b1a7-7b7eeddff936" />
 
-11. Inside `Private IPv4 address assignment` and `Private IPv4 address assignment` select **_Automatically assign_**
+11. Inside `Private IPv4 address assignment` select **_Automatically assign_**
 
     <img width="1610" height="725" alt="image" src="https://github.com/user-attachments/assets/4e477f0d-2276-4508-b81e-aeacde1d3e23" />
 
