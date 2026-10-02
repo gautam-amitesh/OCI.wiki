@@ -139,7 +139,7 @@ Before moving forward we need to install and configure the **OCI Command Line In
 
 8. Then it will ask you to enter name for your key leave it to default by hitting enter
 
-9. Then it will ask you for passphrase for you private key if you don't want to create any passphrase just type `N/A` and hit enter then it will ask for repeating to confirm type `N/A` again and hit enter
+9. Then it will ask you for passphrase for your private key if you don't want to create any passphrase just type `N/A` and hit enter then it will ask for repeating to confirm type `N/A` again and hit enter
 
 10. Finally it all look like this
 
