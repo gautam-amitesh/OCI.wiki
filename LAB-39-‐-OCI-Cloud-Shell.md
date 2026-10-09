@@ -2,7 +2,10 @@
 
 - <img width="1919" alt="image" src="https://github.com/user-attachments/assets/f426e195-1970-4f79-a735-2ddc04922092" />
 
-- <img width="1919" alt="image" src="https://github.com/user-attachments/assets/d80e31ac-29af-4cd4-b506-504a3738b5b4" />
+- <img width="1919" height="1081" alt="image" src="https://github.com/user-attachments/assets/67098fa2-e701-4031-9f22-f583379c932d" />
+
+- <img width="282" height="289" alt="image" src="https://github.com/user-attachments/assets/7d65fff3-ac6a-4dad-b14d-a6eef0e12fa8" />
+
 
 ***
 
@@ -23,4 +26,4 @@ df -h
 lsblk
 ```
 
-<img width="1899" alt="image" src="https://github.com/user-attachments/assets/e5193b19-d4f3-4630-a7d6-49f6734704da" />
+<img width="1900" height="860" alt="image" src="https://github.com/user-attachments/assets/414747cc-c9c7-4466-8108-68d2718f2e40" />
