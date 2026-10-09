@@ -119,9 +119,13 @@ A **Service Gateway** in OCI is a regional component attached to a _**single VCN
 
   <img width="1534" alt="image" src="https://github.com/user-attachments/assets/148db3cb-ba7d-46e1-82ef-a77d2fe777bb" />
 
-# Upload Objects to Bucket using OCI-CLI
+# Upload Objects to Bucket using OCI-CLI via Service Gateway
 
-1. **Create compressed and archived file to test upload**
+1. **Delete the NAT Gateway to validate that objects can be uploaded to the bucket using only the Service Gateway, since the reverse scenario is possible.**
+
+  <img width="1919" height="714" alt="image" src="https://github.com/user-attachments/assets/d8ada90c-8489-4365-b485-246517e5be0e" />
+
+2. **Create compressed and archived file to test upload**
 
   ```
   # Create Directory
@@ -144,7 +148,7 @@ A **Service Gateway** in OCI is a regional component attached to a _**single VCN
 
   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/94446ce7-67bd-45d5-8fed-d82743136a88" />
 
-2. **Run OCI-CLI command to upload this archive file to OCI bucket**
+3. **Run OCI-CLI command to upload this archive file to OCI bucket**
 
   ```
   oci os object put -bn <bucket-name> --file <archive-name>
@@ -152,6 +156,6 @@ A **Service Gateway** in OCI is a regional component attached to a _**single VCN
 
   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/2a7f923d-745b-441c-b062-b71ee0305491" />
 
-3. **Verify object upload in bucket via OCI Console**
+4. **Verify object upload in bucket via OCI Console**
 
   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/fc55407c-313c-4933-97c0-a6f4b9ac0a81" />
