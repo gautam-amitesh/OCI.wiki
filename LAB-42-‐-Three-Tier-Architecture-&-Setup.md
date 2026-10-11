@@ -1,6 +1,6 @@
 In OCI, a **three-tier architecture** is a logical design that divides an application into three layers: the **Presentation Tier**, the **Application (Logic/Business) Tier**, and the **Database (Data) Tier**. Each tier is isolated within its own subnet inside a VCN. To ensure security and controlled network access, **Security Lists, Network Security Groups (NSGs)**, and **Route Tables** are configured and applied to the corresponding subnets.
 
-This architecture proposes the creation of two separate compartments: a `HUB compartment` for **Network and Security Administrators**, and a `SPOKE compartment` for **Application Teams and Database Administrators**.
+This architecture proposes the creation of two separate application compartments: a `HUB compartment` for **Network and Security Administrators**, and a `SPOKE compartment` for **Application Teams and Database Administrators**.
 
 Within the `HUB compartment`, a **HUB VCN** is created that contains a public subnet hosting a **Bastion (Jump) Server**. Within the `SPOKE compartment`, a **SPOKE VCN** is created that contains the following subnets:
 
@@ -10,4 +10,4 @@ Within the `HUB compartment`, a **HUB VCN** is created that contains a public su
 
 This compartmentalized and tiered design enhances security, simplifies administration, and provides clear separation of responsibilities between networking, security, application, and database teams.
 
-<img width="1584" alt="image" src="https://github.com/user-attachments/assets/fa459558-8360-4e7e-a3ce-5dfd3b6dfe2e" />
+<img width="1584" alt="image" src="https://github.com/user-attachments/assets/ce303dfa-8d27-4c16-a90a-54bf63a6994e" />
