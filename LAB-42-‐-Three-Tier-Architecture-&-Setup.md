@@ -10,4 +10,4 @@ Within the `HUB compartment`, a **HUB VCN** is created that contains a public su
 
 This compartmentalized and tiered design enhances security, simplifies administration, and provides clear separation of responsibilities between networking, security, application, and database teams.
 
-<img width="1584" alt="image" src="https://github.com/user-attachments/assets/ce303dfa-8d27-4c16-a90a-54bf63a6994e" />
+<img width="2305" alt="image" src="https://github.com/user-attachments/assets/3e529a21-82dd-49ae-b601-5bf6e0364bb3" />
