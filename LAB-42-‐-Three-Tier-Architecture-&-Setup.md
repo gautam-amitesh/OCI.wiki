@@ -11,3 +11,9 @@ Within the `HUB compartment`, a **HUB VCN** is created that contains a public su
 This compartmentalized and tiered design enhances security, simplifies administration, and provides clear separation of responsibilities between networking, security, application, and database teams.
 
 <img width="2305" alt="image" src="https://github.com/user-attachments/assets/3e529a21-82dd-49ae-b601-5bf6e0364bb3" />
+
+# Setup
+
+1. **Create the `hub_compartment` within the `root` compartment, and create the `hub_network_compartment` and `hub_compute_and_storage_compartment` within the `hub_compartment`.**
+
+   
