@@ -120,3 +120,18 @@ This compartmentalized and tiered design enhances security, simplifies administr
 
 # SPOKE: Create, Configure, and Attach RT
 
+1. **For a standard three-tier SPOKE VCN, only two route tables are typically required: a Public Route Table for the `web_subnet` and a Private Route Table for the `app_subnet` and `db_subnet`. However, to maximize security and completely isolate the database subnet from the public internet, a dedicated route table should be used for the database tier. Create three route tables named `web_subnet-RT`, `app_subnet-RT`, and `db_subnet-RT` for the `web_subnet`, `app_subnet`, and `db_subnet`, respectively. Configure Internet Gateway route rules in `web_subnet-RT`, configure NAT Gateway, Service Gateway, and DRG route rules in `app_subnet-RT`, and configure only a Service Gateway route rule in `db_subnet-RT`. Finally, associate each route table with its corresponding subnet: `web_subnet-RT` with `web_subnet`, `app_subnet-RT` with `app_subnet`, and `db_subnet-RT` with `db_subnet`.**
+
+   <img width="1658" alt="image" src="https://github.com/user-attachments/assets/898f1dfa-2373-41d7-846a-a1c23824144d" />
+
+   <img width="1657" alt="image" src="https://github.com/user-attachments/assets/36c196e2-d176-4f33-9e0e-010c3a10e02f" />
+
+   <img width="1658" alt="image" src="https://github.com/user-attachments/assets/8f257186-3269-44ae-a794-535abb8eb36a" />
+
+   <img width="1658" alt="image" src="https://github.com/user-attachments/assets/b0c4a605-5d54-450e-a3b1-dec360b08da9" />
+
+   <img width="1658" alt="image" src="https://github.com/user-attachments/assets/da9990da-5383-406b-9425-6670e60755fb" />
+
+   <img width="1658" alt="image" src="https://github.com/user-attachments/assets/3501720d-a7a0-4c25-922f-aad46cd01f83" />
+
+   <img width="1657" alt="image" src="https://github.com/user-attachments/assets/0404f06b-2143-45da-865e-7c2374e28239" />
