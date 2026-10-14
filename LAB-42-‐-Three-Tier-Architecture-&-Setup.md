@@ -10,9 +10,9 @@ Within the `HUB compartment`, a **HUB VCN** is created that contains a public su
 
 This compartmentalized and tiered design enhances security, simplifies administration, and provides clear separation of responsibilities between networking, security, application, and database teams.
 
-<img width="2305" alt="image" src="https://github.com/user-attachments/assets/903bf83f-9630-4fb3-bb63-fd72e73f35b8" />
+<img width="2305" alt="image" src="https://github.com/user-attachments/assets/682eaa45-fb47-4fb2-9d91-6a75ce63fac5" />
 
-# Setup
+# Create Compartments
 
 1. **Create the `hub2_compartment` within the `root` compartment, and create the `hub2_network_compartment` and `hub2_compute_and_storage_compartment` within the `hub2_compartment`.**
 
@@ -34,29 +34,35 @@ This compartmentalized and tiered design enhances security, simplifies administr
 
    <img width="410" alt="image" src="https://github.com/user-attachments/assets/a25cd622-213e-45e1-a07d-9f302f06a824" />
 
-3. **Create a `hub2_vcn` and a `public_subnet` within the `hub2_network_compartment`.**
+# Create VCNs & Subnets
+
+1. **Create a `hub2_vcn` and a `public_subnet` within the `hub2_network_compartment`.**
 
    <img width="1657" alt="image" src="https://github.com/user-attachments/assets/dc68a875-50f7-4bc0-867b-f67a3d9d1960" />
 
    <img width="1656" alt="image" src="https://github.com/user-attachments/assets/1b1fcaf3-6769-42a6-b768-d01cb4947330" />
 
-4. **Create a `spoke2_vcn` with three subnets, `web_subnet` (public), `app_subnet` (private), and `db_subnet` (private), within the `spoke2_network_compartment`.**
+2. **Create a `spoke2_vcn` with three subnets, `web_subnet` (public), `app_subnet` (private), and `db_subnet` (private), within the `spoke2_network_compartment`.**
 
    <img width="1655" alt="image" src="https://github.com/user-attachments/assets/4aacc27f-996c-49f3-88b8-02f97b88e797" />
 
    <img width="1657" alt="image" src="https://github.com/user-attachments/assets/64a3a94c-8e09-4892-af5a-287823709ec9" />
 
-5. **Create a security list named `public_subnet-SL` for the `public_subnet` in `hub2_vcn`. Configure an ingress rule to permit SSH access from a specific IP address and an egress rule allowing all destinations and all protocols. Attach the security list to the subnet and remove the default security list association.**
+# HUB: Create, Configure, and Attach SL
+
+1. **Create a security list named `public_subnet-SL` for the `public_subnet` in `hub2_vcn`. Configure an ingress rule to permit SSH access from a specific IP address and an egress rule allowing all destinations and all protocols. Attach the security list to the subnet and remove the default security list association.**
 
    <img width="1643" alt="image" src="https://github.com/user-attachments/assets/864d79ef-ea85-425e-a7a3-3809176a00aa" />
 
    <img width="1656" alt="image" src="https://github.com/user-attachments/assets/e632a77d-4f41-4332-907c-6839be665ead" />
 
-6. **Create an Internet Gateway named `hub2_vcn-IGW` in the `hub2_vcn` VCN.**
+# HUB: Create IGW and DRG
+
+1. **Create an Internet Gateway named `hub2_vcn-IGW` in the `hub2_vcn` VCN.**
 
    <img width="1644" alt="image" src="https://github.com/user-attachments/assets/6e9bc04b-714c-47a6-a5f6-e8e137b68b9f" />
 
-7. **Create a Dynamic Routing Gateway (DRG) named `hub2-spoke2_DRG` in the `hub2_network_compartment`, and then create the corresponding VCN attachments.**
+2. **Create a Dynamic Routing Gateway (DRG) named `hub2-spoke2_DRG` in the `hub2_network_compartment`, and then create the corresponding VCN attachments.**
 
    <img width="1919" alt="image" src="https://github.com/user-attachments/assets/76c3e9e2-b207-4222-8d5a-bc78b9957f04" />
 
@@ -64,10 +70,16 @@ This compartmentalized and tiered design enhances security, simplifies administr
 
    <img width="1643" alt="image" src="https://github.com/user-attachments/assets/e6ca54df-c162-40a4-b409-8648113b53f8" />
 
-8. **Create a route table named `public_subnet-RT`, configure route rules for both the Internet Gateway and the DRG, and associate the route table with the `public_subnet`.**
+# HUB: Create, Configure, and Attach RT
+
+1. **Create a route table named `public_subnet-RT`, configure route rules for both the Internet Gateway and the DRG, and associate the route table with the `public_subnet`.**
 
    <img width="1656" alt="image" src="https://github.com/user-attachments/assets/62f8ed51-7d15-43ef-90cc-3430e889362e" />
 
    <img width="1656" alt="image" src="https://github.com/user-attachments/assets/d5eda1e9-8e0d-47f3-95f2-5b7a64307a2f" />
 
-9. 
+# SPOKE: Create, Configure, and Attach SL
+
+# SPOKE: Create IGW, NAT, SGW, and DRG Attachment
+
+# SPOKE: Create, Configure, and Attach RT
