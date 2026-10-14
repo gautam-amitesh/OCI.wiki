@@ -80,6 +80,43 @@ This compartmentalized and tiered design enhances security, simplifies administr
 
 # SPOKE: Create, Configure, and Attach SL
 
-# SPOKE: Create IGW, NAT, SGW, and DRG Attachment
+1. **Create security lists named `web_subnet-SL`, `app_subnet-SL`, and `db_subnet-SL` for `web_subnet`, `app_subnet`, and `db_subnet` respectively in `spoke2_vcn`.**
+
+   <img width="1645" alt="image" src="https://github.com/user-attachments/assets/f60bc073-0c94-4f1c-a676-f1c7f035349f" />
+
+2. **In `web_subnet-SL` allow inbound TCP connections on port 80 from any source and allow outbound TCP connections to app_subnet on destination port 80. Attach the security list to the `web_subnet` and remove the default security list association.**
+
+   <img width="1647" alt="image" src="https://github.com/user-attachments/assets/0766c79f-cc54-428d-876e-5cd68c01670b" />
+
+   <img width="1647" height="464" alt="image" src="https://github.com/user-attachments/assets/510733e0-ffec-4362-bf59-d22f24812b81" />
+
+3. **In `app_subnet-SL` allow inbound TCP connections from web_subnet on port 80, allow inbound SSH access from the public_subnet of hub2_vcn, and an egress rule allowing all destinations and all protocols. Attach the security list to the `app_subnet` and remove the default security list association.**
+
+   <img width="1647" height="793" alt="image" src="https://github.com/user-attachments/assets/fb3568b0-c6e5-4799-b2f0-be103e9cff12" />
+
+   <img width="1647" height="461" alt="image" src="https://github.com/user-attachments/assets/0cf5d89a-482c-46d1-ad1e-664c666c6b56" />
+
+4. **In `db_subnet-SL` allow inbound TCP connections from app_subnet on port 1521 and allow outbound TCP connection to All IAD Services In Oracle Services Network on all ports. Attach the security list to the `db_subnet` and remove the default security list association.**
+
+   <img width="1647" height="739" alt="image" src="https://github.com/user-attachments/assets/1fe39a7c-92f0-4e4e-83d9-89e48b2fcbba" />
+
+   <img width="1338" height="390" alt="image" src="https://github.com/user-attachments/assets/4bb088c9-31c3-4e5f-a2fc-34c1ca9b1cfc" />
+
+   <img width="1647" height="463" alt="image" src="https://github.com/user-attachments/assets/1616f2f4-e666-4864-ba08-e7884409a8c7" />
+
+# SPOKE: Create IGW, NAT, and SGW
+
+1. **Verify DRG Attachment to VCN and create an Internet Gateway named `spoke2_vcn-IGW` in the `spoke2_vcn` VCN**
+
+   <img width="1647" height="777" alt="image" src="https://github.com/user-attachments/assets/d142a541-de7c-4f5a-a2b6-bacf3dbfc2d2" />
+
+2. **Create a NAT Gateway named `spoke2_vcn-NAT` in the `spoke2_vcn` VCN**
+
+   <img width="1647" height="421" alt="image" src="https://github.com/user-attachments/assets/475488e0-11dd-404d-9348-6fd48fe27398" />
+
+3. **Create a Service Gateway named `spoke2_vcn-SGW` in the `spoke2_vcn` VCN**
+
+   <img width="1647" height="444" alt="image" src="https://github.com/user-attachments/assets/df645f82-ea20-485a-990e-0b802cee51d5" />
 
 # SPOKE: Create, Configure, and Attach RT
+
