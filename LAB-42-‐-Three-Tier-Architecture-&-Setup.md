@@ -90,9 +90,9 @@ This compartmentalized and tiered design enhances security, simplifies administr
 
    <img width="1647" alt="image" src="https://github.com/user-attachments/assets/510733e0-ffec-4362-bf59-d22f24812b81" />
 
-3. **In `app_subnet-SL` allow inbound TCP connections from web_subnet on port 80, allow inbound SSH access from the public_subnet of hub2_vcn, and an egress rule allowing all destinations and all protocols. Attach the security list to the `app_subnet` and remove the default security list association.**
+3. **In `app_subnet-SL` allow inbound TCP connections from `web_subnet` on port 80, allow inbound SSH access from the `public_subnet` of `hub2_vcn`, allow inbound TCP connections on port 80 and ICMP connections from the `public_subnet` of `hub2_vcn`, and an egress rule allowing all destinations and all protocols. Attach the security list to the `app_subnet` and remove the default security list association.**
 
-   <img width="1647" alt="image" src="https://github.com/user-attachments/assets/fb3568b0-c6e5-4799-b2f0-be103e9cff12" />
+   <img width="1647" alt="image" src="https://github.com/user-attachments/assets/7177b40b-7ba2-4c8a-89d0-e7e00f14c355" />
 
    <img width="1647" alt="image" src="https://github.com/user-attachments/assets/0cf5d89a-482c-46d1-ad1e-664c666c6b56" />
 
