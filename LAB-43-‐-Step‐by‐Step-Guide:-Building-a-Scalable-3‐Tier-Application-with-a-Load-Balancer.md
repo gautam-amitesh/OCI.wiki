@@ -128,7 +128,7 @@
 
 **OCI Load Balancer distributes incoming traffic across backend servers using a configurable load-balancing policy such as Round Robin (deprecated), Weighted Round Robin (OCI default), Least Connections, or IP Hash. These algorithms help ensure that traffic is distributed efficiently across available backend servers.**
 
-**In industry instead of deploying a single giant server we add multiple identical instances to our pool, this notion is called Horizontal Scaling (scaling out). To efficiently utilize every active instance in the instance set we use specific load balancing algorithm according to metric/scenario. There are three supported load balancing policies in OCI:**
+**In modern application architectures, instead of deploying a single large server, we deploy multiple identical instances and add them to a server pool. This approach is known as horizontal scaling (scaling out). To ensure that all active instances are utilized efficiently, incoming traffic is distributed among them using a load-balancing algorithm selected based on the application's requirements and traffic patterns. OCI Load Balancer supports the following load-balancing policies:**
 
 - **Round Robin (deprecated)**: Round Robin is the simplest balancing strategy where incoming requests are handed out to healthy backend servers in strict sequential order (Server A -> Server B -> Server C -> repeat) assuming that every server has identical shape (CPU/RAM) and every incoming request takes the exact same amount of time to process which can choke the server if a server is already processing a request and the load balancer keeps throwing requests to the server on its turn.
 
