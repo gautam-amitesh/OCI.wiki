@@ -118,7 +118,7 @@
 
 ***
 
-**So far, I have configured the networking components using the OCI Console. Next, I will deploy a Jump Host named `bastion_server` in the `public_subnet` and an APP Server named `ITSM_server` in the `ITSM_subnet` for testing purposes. On the application server, I will host an `index.html` page that represents the ITSM application.**
+**So far, I have configured the networking components using the OCI Console. Next, I will deploy a Jump Host named `bastion_server` in the `public_subnet` and an APP Server named `ITSM_server` in the `ITSM_subnet`. On the application server, I will host an `index.html` page that represents the ITSM application.**
 
 **To provide external access to the application, I will deploy a public load balancer named `ITSM_servers-LB` in the `web_subnet`. The load balancer will receive incoming web traffic and forward it to the application server in the `ITSM_subnet`. Users will access the ITSM application through the public IP address of the load balancer rather than directly accessing the application server.**
 
