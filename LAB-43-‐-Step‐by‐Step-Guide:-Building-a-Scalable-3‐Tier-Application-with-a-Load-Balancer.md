@@ -54,13 +54,19 @@
 
 <img width="1657" alt="image" src="https://github.com/user-attachments/assets/d4650e23-d418-4827-adfb-f1bc7f15bff6" />
 
+<img width="1657" alt="image" src="https://github.com/user-attachments/assets/4a347936-cc6b-44b0-a7bf-5dad8f1c7086" />
+
 **APP/ITSM Subnet**: Allow inbound `HTTP` connections from `web_subnet`, and permit the corresponding return traffic. Allow inbound `ICMP` connections from `public_subnet` of `ITSM-hub_vcn`, and permit the corresponding return traffic. Allow inbound `SSH` access (`TCP port 22`) from `public_subnet` of `ITSM-hub_vcn`, and permit the corresponding return traffic. Allow inbound `HTTP` connections from `public_subnet` of `ITSM-hub_vcn`, and permit the corresponding return traffic. Allow outbound connectivity to the `public_subnet`, `web_subnet`, `db_subnet`, `Oracle Services Network`, and the `internet` to enable the installation of **update & upgrades**, and permit the corresponding return traffic.
 
 <img width="1809" alt="image" src="https://github.com/user-attachments/assets/133fc9e8-c43d-4626-bbef-3b345f9d47ea" />
 
+<img width="1656" alt="image" src="https://github.com/user-attachments/assets/f53d5130-e688-41dc-9005-cc0531364b6f" />
+
 **DB Subnet**: Allow inbound `TCP` connections on port `1521` from `ITSM_subnet`, and permit the corresponding return traffic. Allow outbound `TCP` connections to all `IAD services in Oracle Services Network`, and permit the corresponding return traffic.
 
 <img width="1806" alt="image" src="https://github.com/user-attachments/assets/904e6927-4667-4e4b-b547-2094b22106a0" />
+
+<img width="1656" alt="image" src="https://github.com/user-attachments/assets/65b78c5f-b908-4348-a9b6-c98542861075" />
 
 ***
 
@@ -118,7 +124,129 @@
 
 ***
 
+# Deploy Jump Host & Backend Server
+
 **So far, I have configured the networking components using the OCI Console. Next, I will deploy a Jump Host named `bastion_server` in the `public_subnet` and an APP Server named `ITSM_server` in the `ITSM_subnet`. On the application server, I will host an `index.html` page that represents the ITSM application.**
+
+## Deploy `bastion_server`
+
+<img width="1111" alt="image" src="https://github.com/user-attachments/assets/90577685-914e-473c-8b7b-308d6de77dc1" />
+
+<img width="885" alt="image" src="https://github.com/user-attachments/assets/15d4fee7-149a-40bd-bfd3-d047add5a7c0" />
+
+<img width="885" alt="image" src="https://github.com/user-attachments/assets/ed71d43e-85ac-401e-a3aa-7cc71ec5f9c7" />
+
+<img width="885" alt="image" src="https://github.com/user-attachments/assets/9d93866b-e590-4e94-8f78-2282fc735364" />
+
+## Setup `bastion_server`
+
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/955940e2-ebb3-401c-8db0-61af427bfb05" />
+
+```
+ssh -i /path-to-private-key opc@public-IP
+```
+
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/b2aa9edf-e9ae-4acf-bf37-1a6d181d7781" />
+
+```
+sudo dnf install telnet
+```
+
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/2e96dc12-f35c-4bb8-bf82-24938325c988" />
+
+```
+sudo su - root
+```
+```
+mkdir ssh-keys
+```
+```
+vi /root/ssh-keys/private_key.pem
+```
+
+<img width="665" alt="image" src="https://github.com/user-attachments/assets/3934534f-81a0-4eec-b372-3be2ad4e444c" />
+
+```
+:wq
+```
+
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/d7f87ae7-7e45-4de1-a5f3-07da9f11076e" />
+
+```
+chmod 400 ssh-keys
+```
+
+## Deploy `ITSM_server`
+
+<img width="1111" alt="image" src="https://github.com/user-attachments/assets/950a7887-fb43-4780-ac00-1d6ae5867b2c" />
+
+<img width="885" alt="image" src="https://github.com/user-attachments/assets/a9484b52-e766-49a4-b190-17d13ba6ef93" />
+
+<img width="885" alt="image" src="https://github.com/user-attachments/assets/475dff98-63ed-4015-955f-8b55eababb7c" />
+
+<img width="885" alt="image" src="https://github.com/user-attachments/assets/b84623b5-a87f-490d-835b-373118450751" />
+
+## Setup `ITSM_server`
+
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/5d68b7e2-150f-4548-8a8b-1be7b6db6074" />
+
+```
+ssh -i /root/ssh-keys/private_key.pem opc@private-IP
+```
+
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/fe1ded99-0747-485a-bdf2-afd8f8da8d8f" />
+
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/904da8c5-5d9e-4604-8144-b0f224231a61" />
+
+**If you are unable to connect to internet to download package but your connection seems complete then navigate to your `ITSM_subnet-RT` and delete route to `Service Gateway` and try again, run following command.**
+```
+sudo dnf install httpd
+```
+
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/d5b7f9be-0fe7-4ce3-902c-fbe3dac90be3" />
+
+```
+sudo firewall-cmd --list-all
+```
+```
+sudo firewall-cmd --permanent --add-service=http
+```
+```
+sudo firewall-cmd --reload
+```
+```
+sudo firewall-cmd --list-all
+```
+
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/bd346394-39cb-4985-aefc-03c37b1f2aab" />
+
+```
+ping ITSM_server-IP
+```
+```
+telnet ITSM_server-IP 80
+```
+
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/6cfd3639-8568-42a8-86d1-229028e67511" />
+
+```
+sudo su - root
+```
+```
+cd /var/www/html
+```
+```
+vi index.html
+```
+
+<img width="1085" alt="image" src="https://github.com/user-attachments/assets/a7349b28-ac1e-4c75-8ab4-98a2b490e264" />
+
+**GitHub link to html file [Html file Script for ITSM Tool](https://github.com/Ayushi-srivastav/OCI/wiki/Html-file-Script-for-ITSM-Tool)**
+```
+:wq
+```
+
+# Deploy Load Balancer
 
 **To provide external access to the application, I will deploy a public load balancer (even if I have a single backend server) named `ITSM_servers-LB` in the `web_subnet`. The load balancer will receive incoming web traffic and forward it to the backend server in the `ITSM_subnet`. Users will access the ITSM application through the public IP address of the load balancer rather than directly accessing the backend server.**
 
@@ -145,3 +273,63 @@
 3. **IP Hash**: IP Hash takes the client's source IP address (and sometimes the destination IP/port), passes it through a mathematical hashing function, and maps the resulting hash value to a specific backend server. As long as the client's IP address remains unchanged, every request from that user is directed to the same backend instance, without the load balancer needing to inject tracking cookies or maintain state tables in memory. This makes it a simple way to achieve session persistence. However, IP Hash has an important limitation. If thousands of users are behind a single corporate NAT proxy or a university network, they all share the same public IP address. In that scenario, IP Hash maps all of those users to the same backend server, unintentionally creating a massive hotspot and resulting in an uneven distribution of traffic across the backend pool.
 
 <img width="1175" alt="image" src="https://github.com/user-attachments/assets/32a7bab7-0fbc-4c34-aaf2-702b378a5b98" />
+
+1. **Navigation**
+
+   ```
+   Navigation menu > Networking > Load balancer (under Load Balancers)
+   ```
+
+   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/359fd7db-287a-46d2-b1ac-956a052474ce" />
+
+2. **Click `Create load balancer`**
+
+   <img width="1865" alt="image" src="https://github.com/user-attachments/assets/437e4d19-56cc-46b9-9c44-4dc9fb3eb203" />
+
+3. **Provide a Load Balancer name, select the Visibility type based on your access requirements, and choose the appropriate public IP configuration. Use `Public` visibility when the load balancer must accept traffic from external users over the internet, or `Private` visibility when access is limited to internal users, such as employees within the organization's network. If you select Public visibility, choose `Ephemeral` as the Public IP Address Type to have OCI automatically assign a temporary public IP address.**
+
+   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/374c22db-bc46-42dd-8f9e-03e2a36b3190" />
+
+4. **Select `ITSM-spoke_vcn` as the VCN and `web_subnet` as the subnet. Because the load balancer is deployed in the `web_subnet` (a public subnet), OCI assigns it a public IP address from the subnet's associated public IP space, enabling it to receive traffic from external users.**
+
+   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/01cab2c5-9676-4d8b-8580-e72198c16957" />
+
+5. **Specify the `Load Balancing Policy`, then select the `Compartment` that contains the `backend servers`. Click `Add Instances` and choose the compute instances that will serve as the Backend Servers for the load balancer.**
+
+   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/86a0ca07-c7d0-4973-bd27-34f46488cd1a" />
+
+   <img width="1534" alt="image" src="https://github.com/user-attachments/assets/833c7fc3-85c9-486c-80a7-7a9407f7c35a" />
+
+   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/283d7eb1-13d6-467c-a350-981353154983" />
+
+6. **Specify the `Health Check Policy` by selecting the appropriate `Protocol` and `Port`. The load balancer uses these settings to periodically probe backend servers and verify that they are healthy, responsive, and capable of serving client requests.**
+
+   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/33ed30c1-fce0-4b21-9d09-595d5575d256" />
+
+7. **Provide a `Backend Set Name`, and in the `Security List` section, select `Manually`. This allows you to configure the required security rules yourself rather than having OCI automatically create or update them, giving you greater control over network access and traffic flow to the backend servers.**
+
+   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/ae534093-6c71-49ba-95de-b3042e539c3d" />
+
+8. **Provide a `Listener Name`, select the appropriate `Protocol` and `Port`, and then create the listener. The listener acts as the entry point for client traffic, accepting incoming connections on the specified protocol and port and forwarding them to the associated backend set based on the configured load balancing policy.**
+
+   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/1eded206-0a88-45c2-9907-1268c169ce47" />
+
+   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/266aa296-f5c5-4450-acfb-67341f09f159" />
+
+# Application Testing
+
+**To access the ITSM Application, open any web browser, enter the `Public IP address` of the Load Balancer in the address bar, and press Enter. The load balancer will receive the request and route it to one of the healthy backend servers according to the configured load balancing policy.**
+
+<img width="1687" alt="image" src="https://github.com/user-attachments/assets/e274f31d-02ed-482e-af42-2a8fc65ead63" />
+
+**If you have configured your browser to automatically upgrade all websites to `HTTPS`, as I have done, you may encounter an error similar to the one shown in the image below. This occurs because the load balancer is configured to accept HTTP traffic only and is not listening for HTTPS connections.**
+
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/161315ea-abcb-43b2-b975-c5dee8d0fc8d" />
+
+**To fix this, go to the browser's address bar and click the URL containing the IP address and click onece again. If the browser has automatically changed the protocol to HTTPS, edit the URL and replace https:// with http://, then press Enter. The browser will then connect to the load balancer using HTTP, which matches the current listener configuration.**
+
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/a14ed487-fe34-44ca-9422-cbae83036231" />
+
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/cf928f3a-a868-4618-bd8d-1ef3ab01d32c" />
+
+<img width="1919" height="1169" alt="image" src="https://github.com/user-attachments/assets/2bc5e671-adee-4af8-9ace-c3729c00311f" />
