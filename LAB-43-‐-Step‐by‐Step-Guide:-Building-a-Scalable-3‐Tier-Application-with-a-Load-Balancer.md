@@ -332,4 +332,4 @@ vi index.html
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/cf928f3a-a868-4618-bd8d-1ef3ab01d32c" />
 
-<img width="1919" height="1169" alt="image" src="https://github.com/user-attachments/assets/2bc5e671-adee-4af8-9ace-c3729c00311f" />
+<img width="1919" alt="image" src="https://github.com/user-attachments/assets/2bc5e671-adee-4af8-9ace-c3729c00311f" />
