@@ -326,7 +326,7 @@ vi index.html
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/161315ea-abcb-43b2-b975-c5dee8d0fc8d" />
 
-**To fix this, go to the browser's address bar and click the URL containing the IP address and click onece again. If the browser has automatically changed the protocol to HTTPS, edit the URL and replace https:// with http://, then press Enter. The browser will then connect to the load balancer using HTTP, which matches the current listener configuration.**
+**To fix this, go to the browser's address bar and click the URL containing the IP address and click once again. If the browser has automatically changed the protocol to HTTPS, edit the URL and replace https:// with http://, then press Enter. The browser will then connect to the load balancer using HTTP, which matches the current listener configuration.**
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/a14ed487-fe34-44ca-9422-cbae83036231" />
 
