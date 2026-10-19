@@ -12,11 +12,11 @@ Software as a Service (SaaS) delivers **browser-based, multi-tenant applications
 
 **Examples**:
 
-- Microsoft 365 (Outlook, Word Online, Teams)
-- Google Workspace (Gmail, Docs, Sheets)
-- Salesforce
-- Zoom
-- Dropbox
+- `Microsoft 365` (Outlook, Word Online, Teams)
+- `Google Workspace` (Gmail, Docs, Sheets)
+- `Salesforce`
+- `Zoom`
+- `Dropbox`
 
 # PaaS
 
@@ -24,11 +24,11 @@ Platform as a Service (PaaS) enables customers to focus on building applications
 
 **Examples**:
 
-- Oracle Autonomous Database
-- Google App Engine
-- Azure App Service
-- AWS Elastic Beanstalk
-- Heroku
+- `Oracle Autonomous Database`
+- `Google App Engine`
+- `Azure App Service`
+- `AWS Elastic Beanstalk`
+- `Heroku`
 
 # IaaS
 
@@ -36,7 +36,7 @@ Infrastructure as a Service (IaaS) allows organizations to provision resources s
 
 **Examples**:
 
-- Oracle Cloud Infrastructure (OCI) Compute Instances
-- Amazon EC2
-- Microsoft Azure Virtual Machines
-- Google Compute Engine
+- `Oracle Cloud Infrastructure (OCI) Compute Instances`
+- `Amazon EC2`
+- `Microsoft Azure Virtual Machines`
+- `Google Compute Engine`
