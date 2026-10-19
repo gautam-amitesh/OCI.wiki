@@ -10,7 +10,7 @@ In essence, cloud computing gives organizations the flexibility to choose the le
 
 Software as a Service (SaaS) delivers **browser-based, multi-tenant applications** that are accessed over HTTPS and typically billed through a per-user monthly subscription model. This eliminates the need to purchase **expensive software licenses, perform local installations, maintain on-premises deployments, or manage periodic software upgrades**, as the cloud provider handles the entire application stack.
 
-Examples:
+**Examples**:
 
 - Microsoft 365 (Outlook, Word Online, Teams)
 - Google Workspace (Gmail, Docs, Sheets)
@@ -22,7 +22,7 @@ Examples:
 
 Platform as a Service (PaaS) enables customers to focus on building applications by providing only their application code or SQL schemas. Tasks such as **installing and maintaining operating systems, tuning database engines, applying security patches, and configuring application runtimes** are handled by the cloud provider.
 
-Examples:
+**Examples**:
 
 - Oracle Autonomous Database
 - Google App Engine
@@ -34,7 +34,7 @@ Examples:
 
 Infrastructure as a Service (IaaS) allows organizations to provision resources such as **virtual machines, block storage volumes, and virtual cloud networks** within seconds through an API call, eliminating the need to purchase, deploy, and maintain physical infrastructure such as **server racks, uninterruptible power supplies (UPS), SAN storage arrays, and network switches**.
 
-Examples:
+**Examples**:
 
 - Oracle Cloud Infrastructure (OCI) Compute Instances
 - Amazon EC2
