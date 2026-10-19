@@ -6,6 +6,8 @@ Some cloud providers offer **Software as a Service (SaaS)**, a ready-to-use mode
 
 In essence, cloud computing gives organizations the flexibility to choose the level of management and responsibility that best aligns with their business and technical requirements.
 
+<img width="442" alt="image" src="https://github.com/user-attachments/assets/36cc764a-8c53-4926-94d9-1a03eecb42d8" />
+
 # SaaS
 
 Software as a Service (SaaS) delivers **browser-based, multi-tenant applications** that are accessed over HTTPS and typically billed through a per-user monthly subscription model. This eliminates the need to purchase **expensive software licenses, perform local installations, maintain on-premises deployments, or manage periodic software upgrades**, as the cloud provider handles the entire application stack.
