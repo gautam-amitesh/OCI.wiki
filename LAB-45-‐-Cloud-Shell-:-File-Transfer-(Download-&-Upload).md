@@ -86,6 +86,9 @@
     ```
     ssh -i ~/.ssh-keys/private-key.pem opc@10.0.1.5
     ```
+    ```
+    yes
+    ```
 
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/b5e63026-763c-4b71-b1f9-b6ceda54c359" />
 
