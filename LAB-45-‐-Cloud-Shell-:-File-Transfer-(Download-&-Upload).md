@@ -83,6 +83,10 @@
 
     <img width="1920" alt="image" src="https://github.com/user-attachments/assets/ddef2f8c-9745-49ad-993d-20ef1fe7004e" />
 
+    ```
+    ssh -i ~/.ssh-keys/private-key.pem opc@10.0.1.5
+    ```
+
 <img width="1920" alt="image" src="https://github.com/user-attachments/assets/b5e63026-763c-4b71-b1f9-b6ceda54c359" />
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/36de7d79-1d7f-466e-b16c-c760c8357bac" />
