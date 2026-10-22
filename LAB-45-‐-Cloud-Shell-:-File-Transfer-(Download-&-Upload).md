@@ -118,4 +118,4 @@
    ls Downloads/ | grep private-key.pem
    ```
 
-**💡 Note: OCI Cloud Shell file transfers are useful for moving files such as _SSH private keys, scripts, configuration files, logs_, and _other artifacts_ between your local workstation and the Cloud Shell environment without requiring _SCP (Secure Copy Protocol), SFTP (SSH File Transfer Protocol)_, a bastion host, or additional network connectivity.**
+**💡 Note: OCI Cloud Shell file transfers are useful for moving files only, not directories, such as _SSH private keys, scripts, configuration files, logs_, and _other artifacts_ between your local workstation and the Cloud Shell environment without requiring _SCP (Secure Copy Protocol), SFTP (SSH File Transfer Protocol)_, a bastion host, or additional network connectivity.**
