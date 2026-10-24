@@ -2,6 +2,8 @@
 
 **To automate this process, we can configure a server with all the required applications, utilities, and security software, and then create a Custom Image from it. New instances can subsequently be launched from this Custom Image, ensuring a consistent configuration, software stack, and operating environment across all servers. We can create custom images for free, but they need to be stored somewhere. This storage is managed by OCI, which _stores custom images in Object Storage_ because they are not typically accessed on a daily basis. Such data can be compressed and archived in a cost-effective storage tier, making Object Storage an ideal choice.**
 
+<img width="978" alt="image" src="https://github.com/user-attachments/assets/e8436557-bc0e-42e8-b1c8-c0fb96ce0edb" />
+
 **To do so, follow the step-by-step guide below.**
 
 1. **Navigate to the `Details` page of the instance for which you want to create a `Custom Image`.**
