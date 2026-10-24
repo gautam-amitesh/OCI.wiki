@@ -6,7 +6,7 @@
 
 **If existing monitoring and observability solutions struggle to provide complete visibility in a traditional on-premises environment, managing a more complex hybrid environment becomes even more challenging. This is where OCI Observability and Management services come into play, providing centralized monitoring, visibility, analytics, and operational insights across both cloud and on-premises resources.**
 
-**Lets create and test rules for events related to Security List and DRG in OCI Networking**
+**Let's create and test an `Events rule` for `Security List` and `DRG` related activities in OCI Networking.**
 
 1. **Navigate to `Observability & Management` -> `Events Service` -> `Rules`.**
 
