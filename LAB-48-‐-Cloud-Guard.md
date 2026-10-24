@@ -41,8 +41,8 @@ Endorse any-user to { WLP_ADHOC_QUERY_READ } in any-tenancy where all { request.
 Endorse any-user to { WLP_ADHOC_RESULTS_CREATE } in any-tenancy where all { request.principal.id = target.agent.id, request.principal.type = 'workloadprotectionagent'}
 ```
 
-<img width="1920" height="412" alt="image" src="https://github.com/user-attachments/assets/bacfc264-f2ec-482c-beeb-00cb86f94574" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/bacfc264-f2ec-482c-beeb-00cb86f94574" />
 
-<img width="1920" height="492" alt="image" src="https://github.com/user-attachments/assets/a7282257-46b9-49f1-a866-ad54a7f46e6f" />
+<img width="1920" alt="image" src="https://github.com/user-attachments/assets/a7282257-46b9-49f1-a866-ad54a7f46e6f" />
 
-<img width="1505" height="282" alt="image" src="https://github.com/user-attachments/assets/e3ce5d5a-0647-459a-ab27-2943bda2d23c" />
+<img width="1505" alt="image" src="https://github.com/user-attachments/assets/e3ce5d5a-0647-459a-ab27-2943bda2d23c" />
