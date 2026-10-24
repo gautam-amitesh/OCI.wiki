@@ -1,6 +1,6 @@
 **A company may have several servers to handle customer workloads. As the company grows and scales, it needs to provision additional servers to support the increasing load. In such a scalable environment, maintaining consistency in utility software, dependencies, and security applications across all servers can be challenging because each server would otherwise require manual installation and configuration.**
 
-**To automate this process, we can configure a server with all the required applications, utilities, and security software, and then create a Custom Image from it. New instances can subsequently be launched from this Custom Image, ensuring a consistent configuration, software stack, and operating environment across all servers.**
+**To automate this process, we can configure a server with all the required applications, utilities, and security software, and then create a Custom Image from it. New instances can subsequently be launched from this Custom Image, ensuring a consistent configuration, software stack, and operating environment across all servers. We can create custom images for free, but they need to be stored somewhere. This storage is managed by OCI, which _stores custom images in Object Storage_ because they are not typically accessed on a daily basis. Such data can be compressed and archived in a cost-effective storage tier, making Object Storage an ideal choice.**
 
 **To do so, follow the step-by-step guide below.**
 
