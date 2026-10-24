@@ -6,28 +6,42 @@
 
 **If existing monitoring and observability solutions struggle to provide complete visibility in a traditional on-premises environment, managing a more complex hybrid environment becomes even more challenging. This is where OCI Observability and Management services come into play, providing centralized monitoring, visibility, analytics, and operational insights across both cloud and on-premises resources.**
 
-<img width="1133" alt="image" src="https://github.com/user-attachments/assets/5814f9e0-5a91-4960-b0aa-3a35a39f5ae0" />
+**Lets create and test rules for events related to Security List and DRG in OCI Networking**
 
-<img width="811" alt="image" src="https://github.com/user-attachments/assets/109764d4-c5e8-4734-8ea3-df4bdfc09ded" />
+1. **Navigate to `Observability & Management` -> `Events Service` -> `Rules`.**
 
-<img width="1315" alt="image" src="https://github.com/user-attachments/assets/43da5853-486c-42b6-a5be-e02a29e702ea" />
+   <img width="1315" alt="image" src="https://github.com/user-attachments/assets/818fdbc1-6b38-4798-8755-bde81404209f" />
 
-<img width="1315" alt="image" src="https://github.com/user-attachments/assets/e2598edf-d41b-4c5a-bd8c-0781cdd231e0" />
+2. **Change `Applied filters` to the `root` compartment and click `Create rule`.**
 
-<img width="589" alt="image" src="https://github.com/user-attachments/assets/2e7af2aa-add5-40ef-9100-f12227977a7c" />
+   <img width="1315" alt="image" src="https://github.com/user-attachments/assets/dc78d260-61e6-4a5f-84db-fc6f84632f9e" />
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/e2e8f2ce-8086-4beb-9d09-130c6c15d899" />
+3. **Provide a `Display name` and `Description`**
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/092720de-8832-41e3-bdd2-ae13b39d0d65" />
+   <img width="1315" alt="image" src="https://github.com/user-attachments/assets/ffb87e1b-2e7d-4e05-bcb1-4a2c1664b29b" />
 
-<img width="1315" alt="image" src="https://github.com/user-attachments/assets/2e31aa27-33e9-436f-b482-a2dd7060a612" />
+4. **Select `Event Type` as `Condition`, choose `Networking` as the `Service name`, and select the S`ecurity List` and `DRG` related events that you want to monitor.**
 
-<img width="1315" alt="image" src="https://github.com/user-attachments/assets/6822d2f0-2f2d-446b-be71-fd7b782af27e" />
+   <img width="1315" alt="image" src="https://github.com/user-attachments/assets/f77a1158-76a5-42e0-bc26-d04eddb6d23e" />
 
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/0db731b0-7dab-4cb0-9de2-6b5783778f00" />
+   <img width="1315" alt="image" src="https://github.com/user-attachments/assets/9adad319-80ee-46b9-ab11-31c9b0a74ec3" />
 
-<img width="1315" alt="image" src="https://github.com/user-attachments/assets/68040184-6c5a-489d-9f9b-ff7e2f7d169e" />
+   <img width="1315" alt="image" src="https://github.com/user-attachments/assets/5f636523-a33f-497b-89be-c027cbcc8698" />
 
-<img width="1919" alt="image" src="https://github.com/user-attachments/assets/e7ea8d2f-2446-47a2-accc-f9971e97a9eb" />
+5. **Select `Notifications` as the `Action type`, choose the `compartment` where the Notification Topic was created, and then select the appropriate `Topic`.**
 
-<img width="1594" alt="image" src="https://github.com/user-attachments/assets/16cca7ab-5c14-416d-9113-60f3bb20af21" />
+   <img width="1315" alt="image" src="https://github.com/user-attachments/assets/2e31aa27-33e9-436f-b482-a2dd7060a612" />
+
+   <img width="1315" alt="image" src="https://github.com/user-attachments/assets/6822d2f0-2f2d-446b-be71-fd7b782af27e" />
+
+6. **Add a new Ingress rule to generate an event and trigger a notification alert.**
+
+   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/0db731b0-7dab-4cb0-9de2-6b5783778f00" />
+
+   <img width="1315" alt="image" src="https://github.com/user-attachments/assets/68040184-6c5a-489d-9f9b-ff7e2f7d169e" />
+
+   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/e7ea8d2f-2446-47a2-accc-f9971e97a9eb" />
+
+7. **Below is a screenshot of the email notification I received at my subscribed email address after the Events rule was triggerred.**
+
+   <img width="1594" alt="image" src="https://github.com/user-attachments/assets/16cca7ab-5c14-416d-9113-60f3bb20af21" />
