@@ -18,7 +18,7 @@
 
    <img width="1920" alt="image" src="https://github.com/user-attachments/assets/bacfc264-f2ec-482c-beeb-00cb86f94574" />
 
-```
+   ```
    allow service cloudguard to manage cloudevents-rules in tenancy where target.rule.type='managed'
    allow service cloudguard to read vaults in tenancy
    allow service cloudguard to read keys in tenancy
