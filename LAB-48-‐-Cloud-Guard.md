@@ -88,38 +88,38 @@
 
 10. **In the `New Problems Trendline`, we can see `2 Medium`, `2 Minor`, and `3 Low` severity problems.**
 
-   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/741650b9-07bf-4dc4-a10a-d47546968b2c" />
+    <img width="1919" alt="image" src="https://github.com/user-attachments/assets/741650b9-07bf-4dc4-a10a-d47546968b2c" />
 
 11. **Let's go through each menu in detail, starting with `Recipes`. There are two types of recipes: `Detector Recipes` and `Responder Recipes`.**
 
-   <img width="321" alt="image" src="https://github.com/user-attachments/assets/08a57b5e-39d8-4930-b14c-b84bb8d62e86" />
+    <img width="321" alt="image" src="https://github.com/user-attachments/assets/08a57b5e-39d8-4930-b14c-b84bb8d62e86" />
 
-   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/384a57a6-f006-44b6-a40a-5530c8afb320" />
+    <img width="1919" alt="image" src="https://github.com/user-attachments/assets/384a57a6-f006-44b6-a40a-5530c8afb320" />
 
-   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/9935da73-73c1-4ebc-a3f9-3403b4d565b2" />
+    <img width="1919" alt="image" src="https://github.com/user-attachments/assets/9935da73-73c1-4ebc-a3f9-3403b4d565b2" />
 
 12. **Navigate to `Alerts`, where you can see three sections: `Problems`, `Recommendations`, and `Responder Activity`.**
 
-   <img width="321" alt="image" src="https://github.com/user-attachments/assets/7d69050b-35bd-4fa5-80eb-868d44c07e55" />
+    <img width="321" alt="image" src="https://github.com/user-attachments/assets/7d69050b-35bd-4fa5-80eb-868d44c07e55" />
 
-   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/62881556-19e9-4960-9b79-56e36cca8dd0" />
+    <img width="1920" alt="image" src="https://github.com/user-attachments/assets/62881556-19e9-4960-9b79-56e36cca8dd0" />
 
-   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/b98ae1c0-ff24-4e3e-9f50-f7b0fcc49fd1" />
+    <img width="1920" alt="image" src="https://github.com/user-attachments/assets/b98ae1c0-ff24-4e3e-9f50-f7b0fcc49fd1" />
 
-   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/99cbfa23-9b25-449e-9b1e-2c0a88a01a7e" />
+    <img width="1919" alt="image" src="https://github.com/user-attachments/assets/99cbfa23-9b25-449e-9b1e-2c0a88a01a7e" />
 
-   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/383eadf5-051e-48b8-bee6-817634c0a4d9" />
+    <img width="1920" alt="image" src="https://github.com/user-attachments/assets/383eadf5-051e-48b8-bee6-817634c0a4d9" />
 
 13. **Navigate to `Configurations`, where you can see the `Target` as tenancy that was selected while enabling Cloud Guard. If needed, you can also disable Cloud Guard from the `Settings` menu.**
 
-   <img width="321" alt="image" src="https://github.com/user-attachments/assets/450de048-9696-4db4-802c-1f856db8562d" />
+    <img width="321" alt="image" src="https://github.com/user-attachments/assets/450de048-9696-4db4-802c-1f856db8562d" />
 
-   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/cff4f2a7-d54c-460f-9b59-a7c92ffdedb4" />
+    <img width="1919" alt="image" src="https://github.com/user-attachments/assets/cff4f2a7-d54c-460f-9b59-a7c92ffdedb4" />
 
-   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/a456e4d5-f2c8-497f-8587-1d000c13a051" />
+    <img width="1920" alt="image" src="https://github.com/user-attachments/assets/a456e4d5-f2c8-497f-8587-1d000c13a051" />
 
 14. **Navigate to `Threat Monitoring` to monitor ongoing threats and security events across your tenancy.**
 
-   <img width="321" alt="image" src="https://github.com/user-attachments/assets/2d61b0de-1cc3-44e0-bbc0-f2ed332fcc8c" />
+    <img width="321" alt="image" src="https://github.com/user-attachments/assets/2d61b0de-1cc3-44e0-bbc0-f2ed332fcc8c" />
 
-   <img width="1919" alt="image" src="https://github.com/user-attachments/assets/8e6ca020-5166-4de9-a6df-cb7130f4228b" />
+    <img width="1919" alt="image" src="https://github.com/user-attachments/assets/8e6ca020-5166-4de9-a6df-cb7130f4228b" />
