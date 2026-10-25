@@ -8,6 +8,8 @@
 
    <img width="1920" alt="image" src="https://github.com/user-attachments/assets/0072c765-7f97-416d-9471-c0e22dd9673b" />
 
+   <img width="1918" alt="image" src="https://github.com/user-attachments/assets/48ce938c-a8a1-49bc-9371-82d142e78d0e" />
+
 2. **Click `Enable Cloud Guard`**
 
    <img width="1506" alt="image" src="https://github.com/user-attachments/assets/fdf75aec-37c7-40c0-a151-cce9fe128f8c" />
