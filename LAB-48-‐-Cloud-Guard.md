@@ -4,7 +4,7 @@
 
 **To Enable Cloud Guard, Follow the Step-by-Step Guide Below**
 
-1. **Search for Cloud Guard in the search box and click the `Cloud Guard` service that appears under `Services`.**
+1. **Search for Cloud Guard in the search box and click the `Cloud Guard` service that appears under `Services` or Navigate like this `Navigation menu > Identity & Security > Cloud Guard`.**
 
    <img width="1920" alt="image" src="https://github.com/user-attachments/assets/0072c765-7f97-416d-9471-c0e22dd9673b" />
 
