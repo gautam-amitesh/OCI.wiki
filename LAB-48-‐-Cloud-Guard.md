@@ -14,7 +14,9 @@
 
    <img width="1506" alt="image" src="https://github.com/user-attachments/assets/fdf75aec-37c7-40c0-a151-cce9fe128f8c" />
 
-3. **Click `Create Policy`**
+3. **To use Oracle Cloud Infrastructure, an administrator must be a member of a group granted security access in a policy  by a tenancy administrator. This access is required whether you're using the Console or the REST API with an SDK, CLI, or other tool. If you get a message that you don't have permission or are unauthorized, verify with the tenancy administrator what type of access you have and which compartment  your access works in. If you are getting this type of error, ask your administrator to click Create Policy in Cloud Guard if Cloud Guard is not already enabled. The administrator should then grant the required permissions to your group. If Cloud Guard is already enabled, ask them to grant the same permissions to your group so that you can access and use Cloud Guard features.**
+
+   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/605533f2-6844-4570-83f1-539776ae1997" />
 
    <img width="1920" alt="image" src="https://github.com/user-attachments/assets/1ff59d56-f8c1-4265-a098-ceb58a3da9b3" />
 
