@@ -1,5 +1,3 @@
-Before and After 2021 (OCI DRG V2 vs LEGACY DRG), Modern Transit Routing & Decoupled Route Table, Hybrid Policies on a Single DRG.
-
 **Architecture of Virtual Cloud Networks (VCNs) in OCI directly influences _security enforcement, management complexity, latency, and cost_. There are two distinct networking topologies: Hub-and-Spoke and Mesh. Both have their own advantages and disadvantages, which determine their suitability for different industry use cases.**
 
 # Hub-and-Spoke Topology
@@ -12,4 +10,6 @@ Before and After 2021 (OCI DRG V2 vs LEGACY DRG), Modern Transit Routing & Decou
 
 # Before and After 2021
 
-**Earlier OCI provided the DRG Legacy which supported single VCN attachment to the DRG but in 2021 OCI introduced a new version of DRG the DRG V2 which supports upto 300 VCN attachment to a single DRG. Traditional cloud routing forced a strict binary choice where you need to either choose Hub-and-Spoke Topology or Mesh Topology but now you can implement both topologies by choosing Hub-and-Spoke model and implementing hybrid transit routing in a single DRG by decoupling route tables. We create a conventional Hub-and-Spoke model where every traffic is inspected by a single centralized firewall but traffic destined to database subnet for database replication is routed directly to that subnet where it need to be replicated without an additional hop to a centralized firewall for this we create two custom DRG route tables one for the traffic which need to be inspected and another one for bypassing the centralized hub firewall.**
+**Earlier, OCI provided the legacy DRG, which supported only a single VCN attachment per DRG. In 2021, OCI introduced a new version, DRG v2, which supports up to 300 VCN attachments to a single DRG. Traditional cloud routing often forced a strict choice between a Hub-and-Spoke topology and a Mesh topology. With DRG v2, however, you can implement characteristics of both topologies by adopting a Hub-and-Spoke model and using hybrid transit routing within a single DRG through route table decoupling.**
+
+**In this approach, we create a conventional Hub-and-Spoke architecture where traffic is inspected by a centralized firewall. At the same time, specific traffic, such as database replication traffic destined for a database subnet, can be routed directly to its destination without taking an additional hop through the centralized firewall. To achieve this, we create two custom DRG route tables: one for traffic that must pass through the centralized inspection point, and another for traffic that can bypass the centralized hub firewall and follow a direct path to its destination.**
