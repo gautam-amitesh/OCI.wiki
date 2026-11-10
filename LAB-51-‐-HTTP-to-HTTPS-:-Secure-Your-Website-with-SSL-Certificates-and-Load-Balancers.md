@@ -12,4 +12,17 @@ To secure our current setup, where we are using an `HTTP` connection and the `pu
 
 <img width="543" alt="image" src="https://github.com/user-attachments/assets/7f1e4df8-5a32-4f7b-ad80-35676a1bfe97" />
 
-# Step 1: 
+# Step 1: Generate Keypair and CSR
+
+1. **Before we run `keytool` we first need to install `Java` in our `App Server`**
+
+   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/8e0489cb-8a27-490d-a02f-5c1caf97ee7d" />
+
+   <img width="1920" alt="image" src="https://github.com/user-attachments/assets/b2b05f83-90fd-4ad0-970e-3ce5d5e3b529" />
+
+   ```
+   dnf install java
+   ```
+   ```
+   java -version
+   ```
