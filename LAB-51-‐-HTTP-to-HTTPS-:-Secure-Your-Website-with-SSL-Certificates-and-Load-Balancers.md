@@ -94,7 +94,7 @@ To secure our current setup, where we are using an `HTTP` connection and the `pu
    cat mykart.csr
    ```
 
-## Step 2: Generate a Certificate
+## Step 2: Issue Certificate and Configure GoDaddy DNS Records
 
 1. **For testing purpose only I am going to use a free certificate authority but it is not recommended to use this CA in production environment. I will signup on ZeroSSL**
 
@@ -134,14 +134,55 @@ To secure our current setup, where we are using an `HTTP` connection and the `pu
 
    <img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/d89d63cc-b126-4b41-85c0-074ba921b502" />
 
+9. **Log in to GoDaddy → navigate to My Products → click DNS next to your domain → click Manage DNS records → click Add New Record and enter the details provided by ZeroSSL → click Save → click Save again.**
+
+   <img width="1920" height="553" alt="image" src="https://github.com/user-attachments/assets/9b749806-4799-4cdd-baa9-b348ab09fb8e" />
+
+   <img width="1920" height="891" alt="image" src="https://github.com/user-attachments/assets/66a5bcc4-2d21-40eb-8c21-145fb96f3ae9" />
+
    <img width="1920" height="785" alt="image" src="https://github.com/user-attachments/assets/9877fdd1-a8db-49da-adb2-2dcdf3678e74" />
 
    <img width="1920" height="1058" alt="image" src="https://github.com/user-attachments/assets/b944e0ce-180e-488c-9e86-63d4823b5c31" />
    
    <img width="1162" height="433" alt="image" src="https://github.com/user-attachments/assets/e1495a46-1e2a-4ea2-8694-71d483adbaa2" />
 
-   <img width="1920" height="1004" alt="image" src="https://github.com/user-attachments/assets/5f82522e-7d17-4caa-a252-190f9d120266" />
+10. **Add the A record for the OCI Load Balancer. An A record (Address record) is a standard DNS record that maps a human-readable domain name (such as yourdomain.com or itsm.yourdomain.com) directly to the IPv4 public IP address of your OCI Load Balancer. Use @ if you want the root domain (yourdomain.com), or type itsm for itsm.yourdomain.com.**
 
-   <img width="1920" height="658" alt="image" src="https://github.com/user-attachments/assets/3e0a03f2-4a62-46db-b22d-3cb5040712e9" />
+    <img width="1920" height="454" alt="image" src="https://github.com/user-attachments/assets/384e816a-d876-4814-bfb1-1895bc258514" />
 
-   <img width="1920" height="1050" alt="image" src="https://github.com/user-attachments/assets/29e51014-49ad-41ec-b3dd-4bf6c65c350d" />
+11. **Come back to ZeroSSL → click Next Step → click Verify Domain → click Download Certificate**
+
+    <img width="1920" height="1004" alt="image" src="https://github.com/user-attachments/assets/5f82522e-7d17-4caa-a252-190f9d120266" />
+
+    <img width="1920" height="658" alt="image" src="https://github.com/user-attachments/assets/3e0a03f2-4a62-46db-b22d-3cb5040712e9" />
+
+    <img width="1920" height="1050" alt="image" src="https://github.com/user-attachments/assets/29e51014-49ad-41ec-b3dd-4bf6c65c350d" />
+
+12. **Extract the .zip archive**
+    
+    <img width="1919" height="442" alt="image" src="https://github.com/user-attachments/assets/52a8387c-ef11-47d5-834f-c6f598f808bc" />
+
+## Step 3: Extract Private Key to PEM for OCI
+
+OCI Load Balancers accept standard PEM-encoded private keys, whereas keytool holds the private key locked inside the PKCS12 keystore file (mykeystore.p12). Extract the private key using OpenSSL:
+
+<img width="1920" height="283" alt="image" src="https://github.com/user-attachments/assets/611144d7-9855-44f5-8e1b-1e5ab944f57c" />
+
+<img width="944" height="934" alt="image" src="https://github.com/user-attachments/assets/083b348f-0ad3-4fd0-b053-d48a07ce55fd" />
+
+```
+openssl pkcs12 -in mykeystore.p12 -passin pass:ChangeMe123 -nocerts -nodes -out private.key
+```
+
+## Step 4: Update Security List of WEB-SUBNET in SPOKE-VCN
+
+1. **Currently I have allowed ingress traffic on only port 80**
+
+   <img width="1644" height="990" alt="image" src="https://github.com/user-attachments/assets/2a465795-7403-4298-9bf8-c30f3228dcc3" />
+
+2. **Click Add Ingress Rules → allow inbound HTTPS connections from any source, and permit the corresponding return traffic.**
+
+   <img width="1644" height="699" alt="image" src="https://github.com/user-attachments/assets/e6ca4f9e-d760-45b7-8cac-c96d790a99f2" />
+
+## Step 5: Import Certificate and Configure HTTPS Listener in OCI
+
